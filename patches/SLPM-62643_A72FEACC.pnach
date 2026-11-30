@@ -1,12 +1,12 @@
 gametitle=Bomberman Land 3 (NTSC-J) (SLPM-62643)
-// Bomberman Land 3 Widescreen v1.0 by GuiAugusti.
+// Bomberman Land 3 Widescreen v1.1 by GuiAugusti.
 // https://github.com/GuiAugusti/bomberman-land-3-widescreen
 // Tick one group only (Game Properties > Patches). PCSX2's "Enable Widescreen Patches" setting
 // turns on the "Widescreen 16:9" group by itself: turn that setting off to use another group.
 
 [Widescreen 16:9]
 author=GuiAugusti
-description=16:9 (v1.0): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on.
+description=16:9 (v1.1): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on.
 gsaspectratio=16:9
 
 // 3D: camera width 640.0 -> 852 (lui a1,0x4455)
@@ -27,6 +27,31 @@ patch=1,EE,00136e38,word,0c043b40
 patch=1,EE,00188f38,word,0c043b56
 // thumbnail capture: FUN_001755f0 calls src/capture.s (jal 0x10ED58)
 patch=1,EE,001756e8,word,0c043b56
+// crowds: the nearest-characters list takes an entry back without unlinking it, and the game hangs (src/npcpool.s)
+patch=1,EE,001666c8,word,12600017
+patch=1,EE,001666cc,word,00002825
+patch=1,EE,001666d0,word,8e630004
+patch=1,EE,001666d4,word,8c63058c
+patch=1,EE,001666d8,word,30630010
+patch=1,EE,001666dc,word,14600003
+patch=1,EE,001666e0,word,00000000
+patch=1,EE,001666e4,word,02608825
+patch=1,EE,001666e8,word,00a09025
+patch=1,EE,001666ec,word,02602825
+patch=1,EE,001666f0,word,8e730000
+patch=1,EE,001666f4,word,1660fff6
+patch=1,EE,001666f8,word,00000000
+patch=1,EE,001666fc,word,1220000a
+patch=1,EE,00166700,word,00000000
+patch=1,EE,00166704,word,8e230000
+patch=1,EE,00166708,word,12400003
+patch=1,EE,0016670c,word,00000000
+patch=1,EE,00166710,word,10000002
+patch=1,EE,00166714,word,ae430000
+patch=1,EE,00166718,word,af839d1c
+patch=1,EE,0016671c,word,ae200000
+patch=1,EE,00166720,word,ae200004
+patch=1,EE,00166724,word,af919d20
 // 2D walker (src/walker2d.s), 493 words at 0010e3b0, factor 0.75
 patch=1,EE,0010e3b0,word,3c190011
 patch=1,EE,0010e3b4,word,8fa80000
@@ -570,7 +595,7 @@ patch=1,EE,0010edb0,word,27bd0010
 
 [Widescreen 16:10]
 author=GuiAugusti
-description=16:10 (v1.0): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 16:10: play full screen on a 16:10 screen.
+description=16:10 (v1.1): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 16:10: play full screen on a 16:10 screen.
 gsaspectratio=16:10
 
 // 3D: camera width 640.0 -> 768 (lui a1,0x4440)
@@ -591,6 +616,31 @@ patch=1,EE,00136e38,word,0c043b40
 patch=1,EE,00188f38,word,0c043b56
 // thumbnail capture: FUN_001755f0 calls src/capture.s (jal 0x10ED58)
 patch=1,EE,001756e8,word,0c043b56
+// crowds: the nearest-characters list takes an entry back without unlinking it, and the game hangs (src/npcpool.s)
+patch=1,EE,001666c8,word,12600017
+patch=1,EE,001666cc,word,00002825
+patch=1,EE,001666d0,word,8e630004
+patch=1,EE,001666d4,word,8c63058c
+patch=1,EE,001666d8,word,30630010
+patch=1,EE,001666dc,word,14600003
+patch=1,EE,001666e0,word,00000000
+patch=1,EE,001666e4,word,02608825
+patch=1,EE,001666e8,word,00a09025
+patch=1,EE,001666ec,word,02602825
+patch=1,EE,001666f0,word,8e730000
+patch=1,EE,001666f4,word,1660fff6
+patch=1,EE,001666f8,word,00000000
+patch=1,EE,001666fc,word,1220000a
+patch=1,EE,00166700,word,00000000
+patch=1,EE,00166704,word,8e230000
+patch=1,EE,00166708,word,12400003
+patch=1,EE,0016670c,word,00000000
+patch=1,EE,00166710,word,10000002
+patch=1,EE,00166714,word,ae430000
+patch=1,EE,00166718,word,af839d1c
+patch=1,EE,0016671c,word,ae200000
+patch=1,EE,00166720,word,ae200004
+patch=1,EE,00166724,word,af919d20
 // 2D walker (src/walker2d.s), 493 words at 0010e3b0, factor 0.832031
 patch=1,EE,0010e3b0,word,3c190011
 patch=1,EE,0010e3b4,word,8fa80000
@@ -1134,7 +1184,7 @@ patch=1,EE,0010edb0,word,27bd0010
 
 [Ultrawide 2560x1080]
 author=GuiAugusti
-description=2560x1080 (v1.0): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 64:27: play full screen on a 2560x1080 screen.
+description=2560x1080 (v1.1): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 64:27: play full screen on a 2560x1080 screen.
 gsaspectratio=64:27
 
 // 3D: camera width 640.0 -> 1136 (lui a1,0x448E)
@@ -1155,6 +1205,31 @@ patch=1,EE,00136e38,word,0c043b40
 patch=1,EE,00188f38,word,0c043b56
 // thumbnail capture: FUN_001755f0 calls src/capture.s (jal 0x10ED58)
 patch=1,EE,001756e8,word,0c043b56
+// crowds: the nearest-characters list takes an entry back without unlinking it, and the game hangs (src/npcpool.s)
+patch=1,EE,001666c8,word,12600017
+patch=1,EE,001666cc,word,00002825
+patch=1,EE,001666d0,word,8e630004
+patch=1,EE,001666d4,word,8c63058c
+patch=1,EE,001666d8,word,30630010
+patch=1,EE,001666dc,word,14600003
+patch=1,EE,001666e0,word,00000000
+patch=1,EE,001666e4,word,02608825
+patch=1,EE,001666e8,word,00a09025
+patch=1,EE,001666ec,word,02602825
+patch=1,EE,001666f0,word,8e730000
+patch=1,EE,001666f4,word,1660fff6
+patch=1,EE,001666f8,word,00000000
+patch=1,EE,001666fc,word,1220000a
+patch=1,EE,00166700,word,00000000
+patch=1,EE,00166704,word,8e230000
+patch=1,EE,00166708,word,12400003
+patch=1,EE,0016670c,word,00000000
+patch=1,EE,00166710,word,10000002
+patch=1,EE,00166714,word,ae430000
+patch=1,EE,00166718,word,af839d1c
+patch=1,EE,0016671c,word,ae200000
+patch=1,EE,00166720,word,ae200004
+patch=1,EE,00166724,word,af919d20
 // 2D walker (src/walker2d.s), 493 words at 0010e3b0, factor 0.5625
 patch=1,EE,0010e3b0,word,3c190011
 patch=1,EE,0010e3b4,word,8fa80000
@@ -1698,7 +1773,7 @@ patch=1,EE,0010edb0,word,27bd0010
 
 [Ultrawide 3440x1440]
 author=GuiAugusti
-description=3440x1440 (v1.0): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 43:18: play full screen on a 3440x1440 screen.
+description=3440x1440 (v1.1): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 43:18: play full screen on a 3440x1440 screen.
 gsaspectratio=43:18
 
 // 3D: camera width 640.0 -> 1144 (lui a1,0x448F)
@@ -1719,6 +1794,31 @@ patch=1,EE,00136e38,word,0c043b40
 patch=1,EE,00188f38,word,0c043b56
 // thumbnail capture: FUN_001755f0 calls src/capture.s (jal 0x10ED58)
 patch=1,EE,001756e8,word,0c043b56
+// crowds: the nearest-characters list takes an entry back without unlinking it, and the game hangs (src/npcpool.s)
+patch=1,EE,001666c8,word,12600017
+patch=1,EE,001666cc,word,00002825
+patch=1,EE,001666d0,word,8e630004
+patch=1,EE,001666d4,word,8c63058c
+patch=1,EE,001666d8,word,30630010
+patch=1,EE,001666dc,word,14600003
+patch=1,EE,001666e0,word,00000000
+patch=1,EE,001666e4,word,02608825
+patch=1,EE,001666e8,word,00a09025
+patch=1,EE,001666ec,word,02602825
+patch=1,EE,001666f0,word,8e730000
+patch=1,EE,001666f4,word,1660fff6
+patch=1,EE,001666f8,word,00000000
+patch=1,EE,001666fc,word,1220000a
+patch=1,EE,00166700,word,00000000
+patch=1,EE,00166704,word,8e230000
+patch=1,EE,00166708,word,12400003
+patch=1,EE,0016670c,word,00000000
+patch=1,EE,00166710,word,10000002
+patch=1,EE,00166714,word,ae430000
+patch=1,EE,00166718,word,af839d1c
+patch=1,EE,0016671c,word,ae200000
+patch=1,EE,00166720,word,ae200004
+patch=1,EE,00166724,word,af919d20
 // 2D walker (src/walker2d.s), 493 words at 0010e3b0, factor 0.558594
 patch=1,EE,0010e3b0,word,3c190011
 patch=1,EE,0010e3b4,word,8fa80000
@@ -2262,7 +2362,7 @@ patch=1,EE,0010edb0,word,27bd0010
 
 [Super ultrawide 32:9]
 author=GuiAugusti
-description=32:9 (v1.0): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 32:9: play full screen on a 32:9 screen.
+description=32:9 (v1.1): wider 3D view, 2D (menus, HUD, text) kept in shape. Hold L1 and press SELECT to turn the 2D squeeze off/on. Sets the picture shape to 32:9: play full screen on a 32:9 screen.
 gsaspectratio=32:9
 
 // 3D: camera width 640.0 -> 1704 (lui a1,0x44D5)
@@ -2283,6 +2383,31 @@ patch=1,EE,00136e38,word,0c043b40
 patch=1,EE,00188f38,word,0c043b56
 // thumbnail capture: FUN_001755f0 calls src/capture.s (jal 0x10ED58)
 patch=1,EE,001756e8,word,0c043b56
+// crowds: the nearest-characters list takes an entry back without unlinking it, and the game hangs (src/npcpool.s)
+patch=1,EE,001666c8,word,12600017
+patch=1,EE,001666cc,word,00002825
+patch=1,EE,001666d0,word,8e630004
+patch=1,EE,001666d4,word,8c63058c
+patch=1,EE,001666d8,word,30630010
+patch=1,EE,001666dc,word,14600003
+patch=1,EE,001666e0,word,00000000
+patch=1,EE,001666e4,word,02608825
+patch=1,EE,001666e8,word,00a09025
+patch=1,EE,001666ec,word,02602825
+patch=1,EE,001666f0,word,8e730000
+patch=1,EE,001666f4,word,1660fff6
+patch=1,EE,001666f8,word,00000000
+patch=1,EE,001666fc,word,1220000a
+patch=1,EE,00166700,word,00000000
+patch=1,EE,00166704,word,8e230000
+patch=1,EE,00166708,word,12400003
+patch=1,EE,0016670c,word,00000000
+patch=1,EE,00166710,word,10000002
+patch=1,EE,00166714,word,ae430000
+patch=1,EE,00166718,word,af839d1c
+patch=1,EE,0016671c,word,ae200000
+patch=1,EE,00166720,word,ae200004
+patch=1,EE,00166724,word,af919d20
 // 2D walker (src/walker2d.s), 493 words at 0010e3b0, factor 0.375
 patch=1,EE,0010e3b0,word,3c190011
 patch=1,EE,0010e3b4,word,8fa80000

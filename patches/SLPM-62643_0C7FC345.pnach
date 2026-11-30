@@ -1,12 +1,12 @@
 gametitle=Bomberman Land 3 (NTSC-J) (SLPM-62643) Battle Mode (BATTLES.ELF)
-// Bomberman Land 3 Widescreen v1.0 by GuiAugusti.
+// Bomberman Land 3 Widescreen v1.1 by GuiAugusti.
 // https://github.com/GuiAugusti/bomberman-land-3-widescreen
 // PCSX2 loads this file when the game starts Battle Mode. The group names match the ones
 // in SLPM-62643_A72FEACC.pnach, so the group ticked for the game applies here too.
 
 [Widescreen 16:9]
 author=GuiAugusti
-description=Battle Mode, 16:9 (v1.0): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
+description=Battle Mode, 16:9 (v1.1): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
 gsaspectratio=16:9
 
 // 3D: view window x = 1.333333 / sx instead of 1 / sx (lui at,0x3FAA)
@@ -419,7 +419,7 @@ patch=1,EE,002a5708,word,00000000
 
 [Widescreen 16:10]
 author=GuiAugusti
-description=Battle Mode, 16:10 (v1.0): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
+description=Battle Mode, 16:10 (v1.1): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
 gsaspectratio=16:10
 
 // 3D: view window x = 1.201878 / sx instead of 1 / sx (lui at,0x3F99)
@@ -832,7 +832,7 @@ patch=1,EE,002a5708,word,00000000
 
 [Ultrawide 2560x1080]
 author=GuiAugusti
-description=Battle Mode, 2560x1080 (v1.0): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
+description=Battle Mode, 2560x1080 (v1.1): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
 gsaspectratio=64:27
 
 // 3D: view window x = 1.777778 / sx instead of 1 / sx (lui at,0x3FE3)
@@ -1245,7 +1245,7 @@ patch=1,EE,002a5708,word,00000000
 
 [Ultrawide 3440x1440]
 author=GuiAugusti
-description=Battle Mode, 3440x1440 (v1.0): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
+description=Battle Mode, 3440x1440 (v1.1): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
 gsaspectratio=43:18
 
 // 3D: view window x = 1.790210 / sx instead of 1 / sx (lui at,0x3FE5)
@@ -1658,7 +1658,7 @@ patch=1,EE,002a5708,word,00000000
 
 [Super ultrawide 32:9]
 author=GuiAugusti
-description=Battle Mode, 32:9 (v1.0): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
+description=Battle Mode, 32:9 (v1.1): wider 3D view, HUD and menus kept in shape, TV flicker filter off.
 gsaspectratio=32:9
 
 // 3D: view window x = 2.666667 / sx instead of 1 / sx (lui at,0x402A)
