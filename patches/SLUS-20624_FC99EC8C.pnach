@@ -2,23 +2,43 @@ gametitle=The Simpsons - Hit & Run (NTSC-U) SLUS-20624 FC99EC8C
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=PeterDelta
-description=Renders the game in 16:9 aspect ratio.
-patch=0,EE,00138990,word,3C013FE3
-patch=0,EE,00138994,word,34218E39
-patch=0,EE,00142EC8,word,3C013FE3
-patch=0,EE,00142ECC,word,34218E39
-patch=0,EE,0014B32C,word,3C013FE3
-patch=0,EE,0014B330,word,34218E39
-patch=0,EE,002A0B10,word,3C013FE3
-patch=0,EE,002A0B14,word,34218E39
-patch=0,EE,001ED69C,word,3C013F00
-patch=0,EE,0031C9EC,word,3C013F00
-patch=0,EE,0031C990,word,3C013F40
-patch=0,EE,0032B5D4,word,3C013F88
-patch=0,EE,00354208,word,3C013F92
-patch=0,EE,0037E9DC,word,3C013F1D
-patch=0,EE,00416D50,word,3C01BFC7
+author=CRASHARKI
+description=Enable unused native widescreen.
+// 1. Native widescreen flag
+patch=1,EE,0036D9A4,word,24020001
+patch=1,EE,001A8F24,word,24020001
+// 2. 3D minimap
+patch=1,EE,001E3EC0,word,080E34CC
+patch=1,EE,0038D330,word,3C013FAB
+patch=1,EE,0038D334,word,44811000
+patch=1,EE,0038D338,word,46020002
+patch=1,EE,0038D33C,word,08078FB2
+patch=1,EE,0038D340,word,E4400054
+patch=1,EE,001E3BC8,word,08040032
+patch=1,EE,001000C8,word,8E08000C
+patch=1,EE,001000CC,word,8E090014
+patch=1,EE,001000D0,word,00085083
+patch=1,EE,001000D4,word,010A4023
+patch=1,EE,001000D8,word,00095083
+patch=1,EE,001000DC,word,012A4823
+patch=1,EE,001000E0,word,25080050
+patch=1,EE,001000E4,word,AE08000C
+patch=1,EE,001000E8,word,3C050047
+patch=1,EE,001000EC,word,08078EF4
+patch=1,EE,001000F0,word,AE090014
+patch=1,EE,001E40C8,word,08104049
+patch=1,EE,00410124,word,00050903
+patch=1,EE,00410128,word,00A13821
+patch=1,EE,0041012C,word,00070883
+patch=1,EE,00410130,word,00E13821
+patch=1,EE,00410134,word,01642021
+patch=1,EE,00410138,word,08079034
+patch=1,EE,0041013C,word,24E5FF9C
+patch=1,EE,001E465C,word,08044F57
+patch=1,EE,00113D5C,word,44060800
+patch=1,EE,00113D60,word,00050883
+patch=1,EE,00113D64,word,08079199
+patch=1,EE,00113D68,word,00A12821
 
 [Remove Blur]
 author=PeterDelta
