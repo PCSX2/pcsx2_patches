@@ -1,0 +1,28 @@
+gametitle=Jackass - The Game - PAL-A (SLES-55081)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// 1) Force native 16:9 mode.
+patch=1,EE,00290EA0,word,03E00008
+patch=1,EE,00290EA4,word,24020001
+// 2) Correct the HUD / 2D layer.
+patch=1,EE,00223E9C,word,3C0243A0
+patch=1,EE,00223EA8,word,44821000
+patch=1,EE,00223EB8,word,3C024370
+patch=1,EE,00223EC0,word,44820000
+patch=1,EE,00314CE4,word,3C024370
+patch=1,EE,00314CEC,word,44821000
+patch=1,EE,00314CF4,word,3C0243A0
+patch=1,EE,00314CFC,word,44820000
+patch=1,EE,0034C394,word,3C0243A0
+patch=1,EE,0034C3A0,word,44821000
+patch=1,EE,0034C3AC,word,3C024370
+patch=1,EE,0034C3B4,word,44820000
+patch=1,EE,00352EA0,word,3C0243A0
+patch=1,EE,00352EAC,word,44821000
+patch=1,EE,00352EB8,word,3C024370
+patch=1,EE,00352EC0,word,44820000
+patch=1,EE,00360970,word,3C0243A0
+patch=1,EE,00360974,word,44820000
