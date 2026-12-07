@@ -1,4 +1,10 @@
-gametitle=Seiken Densetsu 4 NTSC-J SLPM-66576 E48CAA01
+gametitle=Dawn of Mana (J) (SLPM_66576)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+description= Widescreen Hack (16:9) (NTSC-U) (pavachan) (pnach NTSC-J by Arapapa)
+
+patch=1,EE,20A07740,extended,3F400000 // 3F800000
 
 [60 FPS]
 author=kaqhahk (ported from Gabominated)
@@ -6,4 +12,3 @@ description=60 FPS in-game, 30 FPS during FMVs. Might need EE Overclock.
 patch=1,EE,201132D0,extended,28620001
 patch=1,EE,E001FFFF,extended,105D3990
 patch=1,EE,201132D0,extended,28620002
-
