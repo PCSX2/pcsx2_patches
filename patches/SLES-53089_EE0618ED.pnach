@@ -1,7 +1,10 @@
+[Widescreen 32:9]
+gsaspectratio=Stretch
+author=TheN3gative1
+description=32:9 Hor+ with perimeter HUD
 // V8 Supercars Australia 3 (Australia), SLES-53089 / EE0618ED.
 // Set PCSX2 Aspect Ratio to Stretch (Fit to Window / Fullscreen) on a 32:9 display.
 // Cold-boot when changing patches. Enable only one 32:9 patch for this game.
-[32:9 Hor+ with perimeter HUD]
 patch=1,EE,D0601746,extended,20100000
 patch=1,EE,2040014c,extended,08044000
 patch=1,EE,20400180,extended,08044008
