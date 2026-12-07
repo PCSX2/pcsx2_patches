@@ -1,10 +1,20 @@
-gametitle=Dawn of Mana (J) (SLPM_66576)
+gametitle=Seiken Densetsu 4 * NTSC-J * SLPM-66576 * E48CAA01
+// Dawn of Mana
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description= Widescreen Hack (16:9) (NTSC-U) (pavachan) (pnach NTSC-J by Arapapa)
-
+author=pavachan, ported by arapapa
 patch=1,EE,20A07740,extended,3F400000 // 3F800000
+
+[Widescreen 16:10]
+gsaspectratio=Stretch
+author=pavachan, ported by arapapa
+patch=1,EE,20A07740,extended,3F555555
+
+[Widescreen 15:10]
+gsaspectratio=Stretch
+author=pavachan, ported by arapapa
+patch=1,EE,20A07740,extended,3F638E39
 
 [60 FPS]
 author=kaqhahk (ported from Gabominated)
