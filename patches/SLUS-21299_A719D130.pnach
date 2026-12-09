@@ -1,21 +1,48 @@
 gametitle=Dynasty Warriors 5: Xtreme Legends (SLUS-21299)
 
 [Widescreen 16:9]
-gsaspectratio=16:9
 author=nemesis2000
+gsaspectratio=16:9
 patch=1,EE,00146d7c,word,3c0243d6
 patch=1,EE,0019814c,word,3c023f2b
 patch=1,EE,00146ac4,word,3c023e10 // cutscene zoom (fixes crash)
 
-
 [No-Interlacing]
-gsinterlacemode=1
 author=someother1ne
+gsinterlacemode=1
 patch=1,EE,20112964,word,64420000
 patch=1,EE,201427D0,word,30420000
 
-
 [Load original (Enables Musou and Free modes)]
-description=Dw5xl contains all files required to play Musou/Free modes, This mod unhides Musou/Free mode.
 author=MichaelMusou
+description=Dw5xl contains all files required to play Musou/Free modes, This mod unhides Musou/Free mode.
 patch=1,EE,001abed4,word,24020001
+
+[No vertical lines]
+author=musahi0128
+description=Original author unknown, found these patch at www.reddit.com/r/dynastywarriors/s/zsUpzPcs5L
+patch=1,EE,001434d4,word,2AA20001
+patch=1,EE,001433f4,word,24090200
+patch=1,EE,00143454,word,24090200
+patch=1,EE,00143430,word,26020900
+patch=1,EE,00143494,word,26020900
+patch=1,EE,00143688,word,2A220001
+patch=1,EE,0014360c,word,24090200
+patch=1,EE,00143658,word,26620900
+
+[Upscale message box]
+author=musahi0128
+description=Original author unknown, found these patch at www.reddit.com/r/dynastywarriors/s/zsUpzPcs5L
+patch=1,EE,0023A750,word,25B9FFF9
+patch=1,EE,0023A718,word,24110055
+patch=1,EE,0023A728,word,25910055
+
+[Increased draw distance]
+author=musahi0128
+description=Original author unknown, found these patch at www.reddit.com/r/dynastywarriors/s/zsUpzPcs5L
+patch=1,EE,204B05B8,extended,465ac000
+patch=1,EE,204B05bc,extended,466a6000
+
+// Original author unknown, found these patch at www.reddit.com/r/dynastywarriors/s/zsUpzPcs5L
+// Set Graphics → Upscaling Fixes → Round Sprite to "half" to fix ground line artifacts
+// If you can't find Graphics → Upscaling Fixes, you need to tick on Graphics → Rendering → Manual Hardware Renderer Fixes
