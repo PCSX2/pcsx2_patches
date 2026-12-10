@@ -3,10 +3,11 @@ gametitle=Looney Tunes - Back in Action (SLUS-20853)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=CRASHARKI
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
-patch=1,EE,202D1F3C,extended,4019999A //Viewport Width (Main Menu)
-patch=1,EE,E0010001,extended,00367370
-patch=1,EE,202D1F3C,extended,3FE66666 //4019999A Viewport Width
+description=Renders the game in 16:9 aspect ratio.
+patch=1,EE,201F7078,extended,C441F8AC
+patch=1,EE,2020AE44,extended,3C013FE6
+patch=1,EE,2020AE48,extended,34216666
+patch=1,EE,2020AE50,extended,4481A000
 
 [60 FPS]
 author=asasega + PeterDelta

@@ -3,8 +3,13 @@ gametitle=Taz Wanted (SLES-50649)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=CRASHARKI
-description=Run the game at 16:9 Widescreen Aspect Ratio from the start.
-patch=1,EE,203FEE00,word,00000910 //00000304 //HUD
-patch=1,EE,20412454,byte,1 //0 //In-game option
-patch=1,EE,D03FEE20,extended,0000CBE4 //Is default viewport
-patch=1,EE,203FEE24,extended,3FE81F26 //3FC39C01 //Rendering
+description=Enable native widescreen.
+// 1. Boot: always take the native 16:9 branch of 0x25FCF0
+patch=0,EE,2025FD14,word,00000000
+// 2. Let 0x25F6C0 recompute the FOV even when the flag does not change
+patch=0,EE,2025F704,word,00000000
+// 3. Language select and in-engine intro: do not force 4:3
+patch=0,EE,2014C494,word,24040000
+patch=0,EE,20246850,word,24040000
+// 4. Keep the game's own widescreen option enabled
+patch=1,EE,20412454,byte,1

@@ -1,17 +1,20 @@
-gametitle=Family Guy - The Video Game PAL-M SLES-54126 E393DFE5
+gametitle=Family Guy - Video Game (SLES-54126)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=Brandondorf9999
-description=Widescreen update
-patch=1,EE,0011B3A8,word,00000000 //10400009
-patch=1,EE,0011B3BC,word,3C013F80 //3C013F59
-patch=1,EE,0011B3C0,word,34210000 //3421999A
-
-[50/60 FPS]
 author=CRASHARKI
-description=Patches the game to run at 50 FPS. (Original NTSC-U pnach by asasega)
-patch=1,EE,2025989C,word,00000001 //00000002
+description=Enable unused native widescreen.
+// 3D/projection widescreen like in XBOX version
+patch=1,EE,0011B3A4,word,24020001 // v0 = 1 (projection path; keep 0.85 constant untouched)
+patch=1,EE,0011B4C0,word,24020001 // v0 = 1 (projection aspect factor 0.75/1.0 select)
+// HUD adapted for widescreen like in PSP version (Breaks health/sound bars)
+//patch=1,EE,00105EA8,word,24040001 // HUD/UI rescale (breaks HUD layout)
+//patch=1,EE,00105DFC,word,24020001 // world/screen aspect math; can counteract/no visible gain
+
+//[50/60 FPS]
+//author=CRASHARKI
+//description=Patches the game to run at 50 FPS. (Original NTSC-U pnach by asasega)
+//patch=1,EE,2025989C,word,00000001 //00000002
 
 [NTSC Mode]
 author=Gabominated
