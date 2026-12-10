@@ -26,14 +26,14 @@ patch=1,EE,00143688,word,2A220001
 patch=1,EE,0014360c,word,24090200
 patch=1,EE,00143658,word,26620900
 
-[Ground/terrain lines Fix]
+[Ground/terrain lines fix]
 author=Michael
 comment=discord.gg/SpCw3vC
 description=Fixes emulator issue of black (sometimes other colors) lines appearing on the ground. 
 patch=1,EE,001C3C94,word,00000000 
 patch=1,EE,001c3d80,word,00000000 
 
-[Message box upscaling Fix]
+[Message box upscaling fix]
 author=Michael
 comment=discord.gg/SpCw3vC
 description=Fixes lines inside the message box when upscaling.
