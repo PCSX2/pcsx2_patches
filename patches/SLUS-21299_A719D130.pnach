@@ -7,15 +7,49 @@ patch=1,EE,00146d7c,word,3c0243d6
 patch=1,EE,0019814c,word,3c023f2b
 patch=1,EE,00146ac4,word,3c023e10 // cutscene zoom (fixes crash)
 
-
-[No-Interlacing]
+[No interlacing]
 gsinterlacemode=1
 author=someother1ne
 patch=1,EE,20112964,word,64420000
 patch=1,EE,201427D0,word,30420000
 
+[Vertical lines fix]
+author=Michael
+// discord.gg/SpCw3vC
+description=Upscaling the game in emulator causes vertical lines to appear. This should fix the issue. 
+patch=1,EE,001434d4,word,2AA20001
+patch=1,EE,001433f4,word,24090200
+patch=1,EE,00143454,word,24090200
+patch=1,EE,00143430,word,26020900
+patch=1,EE,00143494,word,26020900
+patch=1,EE,00143688,word,2A220001
+patch=1,EE,0014360c,word,24090200
+patch=1,EE,00143658,word,26620900
+
+[Ground/terrain lines fix]
+author=Michael
+// discord.gg/SpCw3vC
+description=Fixes emulator issue of black (sometimes other colors) lines appearing on the ground. 
+patch=1,EE,001C3C94,word,00000000 
+patch=1,EE,001c3d80,word,00000000 
+
+[Message box upscaling fix]
+author=Michael
+// discord.gg/SpCw3vC
+description=Fixes lines inside the message box when upscaling.
+patch=1,EE,0023A750,word,25B9FFF9
+patch=1,EE,0023A718,word,24110055
+patch=1,EE,0023A728,word,25910055
+
+[Increased draw distance]
+author=Michael
+// discord.gg/SpCw3vC
+description=Increases rendering/fog range. Use EE Cycle Rate 180% if laggy. Careful with widescreen patch and this together.
+patch=1,EE,204B05B8,extended,465ac000
+patch=1,EE,204B05bc,extended,466a6000
 
 [Load original (Enables Musou and Free modes)]
-description=Dw5xl contains all files required to play Musou/Free modes, This mod unhides Musou/Free mode.
-author=MichaelMusou
+author=Michael
+// discord.gg/SpCw3vC
+description=DW5xl contains all files required to play Musou/Free modes. This mod unhides Musou/free mode always. Effectively removing any need to play base dw5.
 patch=1,EE,001abed4,word,24020001
