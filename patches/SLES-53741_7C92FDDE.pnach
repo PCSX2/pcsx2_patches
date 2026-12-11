@@ -39,7 +39,13 @@ description=Flips up/down on the right stick. Only if that axis feels inverted t
 //pad read: use RY instead of (255 - RY)
 patch=1,EE,003A2F84,word,0040182D //00621823 move v1,v0
 
-[50 FPS]
+[50/60 FPS]
 author=PeterDelta & asasega (PAL-R by btokmyrza)
-description=Unlocks 50 FPS. Might need EE Overclock at 130%.
+description=Unlocks 50 FPS, or 60 FPS together with NTSC Mode. Might need EE Overclock at 130%.
 patch=1,EE,00521C58,byte,01 //02
+
+[NTSC Mode]
+author=Gabominated
+description=Starts the game in NTSC mode (60 Hz) instead of PAL (50 Hz).
+//skip the PAL build's default "PAL" display setting, so the engine falls back to NTSC
+patch=0,EE,0026DBD0,word,00000000 //ACA20010 sw v0,0x10(a1)
