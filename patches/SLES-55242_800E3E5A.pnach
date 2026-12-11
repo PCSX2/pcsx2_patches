@@ -1,0 +1,25 @@
+gametitle=Yakuza 2 (PAL) (SLES-55242)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// Force the native "Screen Size: Wide" flag (0x8) at every consumer.
+// Movie scene builder: select the W_ wide FMV variants.
+patch=1,EE,002BE618,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+patch=1,EE,002BEB80,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// Movie TV-mode sync: apply wide (mode 6).
+patch=1,EE,00377BD8,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// FMV caption scale correction (4:3 -> 16:9 factor).
+patch=1,EE,003ADDC8,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// TALK picture path: Media\TALK\PICTUREWIDE.
+patch=1,EE,0041C838,word,24030008 // andi $v1,$v1,8  -> addiu $v1,$zero,8
+// CActWideTVManager constructor: initialize as wide (16:9 aspect).
+patch=1,EE,00429D44,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// Settings-menu UI layout for wide mode.
+patch=1,EE,003DF960,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+patch=1,EE,003E1E88,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// Settings commit: apply the wide TV mode.
+patch=1,EE,003E2654,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// Runtime wide flag byte 0x17766E (consumed by the renderer).
+patch=1,EE,0048D4C4,word,24030008 // andi $v1,$a2,8  -> addiu $v1,$zero,8

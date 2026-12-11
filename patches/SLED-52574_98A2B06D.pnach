@@ -1,0 +1,7 @@
+gametitle=Crash Bandicoot - Unlimited & Spyro - A Hero's Tail [Demo]
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable unused native widescreen in the Spyro: A Hero's Tail demo.
+patch=1,EE,003F05D1,byte,1

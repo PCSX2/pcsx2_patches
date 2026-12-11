@@ -1,0 +1,16 @@
+gametitle=Yakuza (PAL-M) (SLES-54171)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// Initialize CActWideTVManager as wide -> [obj+0x74]=1 (16:9 aspect).
+patch=1,EE,003F7B38,word,24030008 // andi $v1,$v1,8  -> addiu $v1,$zero,8
+// Runtime TV-mode sync -> set mode 6 (wide).
+patch=1,EE,0034CB78,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// UI / screen-scale adjustment for 16:9.
+patch=1,EE,003803BC,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// Movie captions / subtitles in wide mode.
+patch=1,EE,00279884,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+patch=1,EE,00279AF4,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+patch=1,EE,0027A240,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
