@@ -1,24 +1,36 @@
-gametitle=Nickelodeon SpongeBob SquarePants in: Battle for Bikini Bottom (SLUS-20680)
+gametitle=SpongeBob SquarePants - Battle for Bikini Bottom (NTSC-U) (SLUS-20680)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
+author=CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// Main menu (MNU3) renders in Vert-; gameplay and cutscenes render in Hor+.
+patch=1,EE,0035CE4C,word,0C0F5CA6
+patch=1,EE,0035CE50,word,00000000
+patch=1,EE,0035CE58,word,00000000
+// Main menu is detected through zMenuRunning (0x0050F660).
+patch=1,EE,003D7298,word,3C080051
+patch=1,EE,003D729C,word,8D09F660
+patch=1,EE,003D72A0,word,15200007
+patch=1,EE,003D72A4,word,00000000
+patch=1,EE,003D72A8,word,00000000
+patch=1,EE,003D72AC,word,46000882
+patch=1,EE,003D72B0,word,460100C3
+patch=1,EE,003D72B4,word,E7A2002C
+patch=1,EE,003D72B8,word,03E00008
+patch=1,EE,003D72BC,word,E7A30028
+patch=1,EE,003D72C0,word,46000882
+patch=1,EE,003D72C4,word,46011082
+patch=1,EE,003D72C8,word,E7A2002C
+patch=1,EE,003D72CC,word,03E00008
+patch=1,EE,003D72D0,word,E7A00028
+
+[480p Mode]
+gsinterlacemode=1
 author=nemesis2000
-
-//gameplay
-patch=1,EE,0035ce30,word,0c045286
-patch=1,EE,0035ce34,word,00000000
-patch=1,EE,0035ce38,word,3c023f40
-patch=1,EE,0035ce3c,word,0200202d
-patch=1,EE,0035ce40,word,44820800
-patch=1,EE,0035ce44,word,27a50028
-patch=1,EE,0035ce48,word,46010083
-patch=1,EE,0035ce4c,word,e7a20028
-
-//480p
+description=SDTV 480p mode at start.
 patch=1,EE,00263ddc,word,24050000
 patch=1,EE,00263de0,word,24060050
 patch=1,EE,00263128,word,24060050
 patch=1,EE,0026312c,word,24050000
 patch=1,EE,00102254,word,3c090010
-
-
