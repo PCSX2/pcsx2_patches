@@ -1,6 +1,12 @@
 gametitle=Sonic Gems Collection (PAL-M) SLES-53350 4A198252 Main CRC
 
-[Sonic CD 60 FPS]
+[Widescreen 16:9]
+author=CRASHARKI
+description=Renders the following games in 16:9 aspect ratio: Sonic the Fighters and Sonic R.
+//Used to enable SLES-53350_D651C407.pnach elf: S0.DAT Sonic the Fighters.
+//Used to enable SLES-53350_4D30AC3B.pnach elf: S2.DAT Sonic R.
+
+[480p Mode]
 author=PeterDelta
-description=SDTV 480p mode when starting Sonic CD
-//Used to enable SLES-53350_82DB1E89.pnach elf: S1.DAT Sonic CD
+description=SDTV 480p mode when starting Sonic CD.
+//Used to enable SLES-53350_82DB1E89.pnach elf: S1.DAT Sonic CD.
