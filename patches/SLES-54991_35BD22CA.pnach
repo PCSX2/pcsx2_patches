@@ -3,7 +3,7 @@ gametitle=Nicktoons - Attack of the Toybots (E)(SLES-54991)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+description=Renders the game in 16:9 aspect ratio.
 //Zoom
 patch=1,EE,0012a828,word,3c013f80 //3c013f40
 

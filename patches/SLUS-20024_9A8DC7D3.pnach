@@ -3,7 +3,7 @@ gametitle=Blood Omen 2: The Legacy of Kain Series (SLUS-20024)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=pavachan & nemesis2000
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 //Widescreen
 patch=1,EE,00312b08,word,3C013FE3
 patch=1,EE,00312b0c,word,34218E38

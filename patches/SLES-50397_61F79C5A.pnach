@@ -3,7 +3,7 @@ gametitle=Prisoner of War (PAL-M5) (SLES-50397) 61F79C5A COLDITZ.ELF
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0039c3dc,word,0c1127e8 // 3c013f80
 patch=1,EE,0039c3e0,word,00000000 // 4481a000
 patch=1,EE,00449fa0,word,3c013f40 // 00000000 hor fov

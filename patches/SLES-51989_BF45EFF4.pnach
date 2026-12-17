@@ -3,7 +3,7 @@ gametitle=Wallace & Gromit in Project Zoo (PAL-M) SLES-51989 BF45EFF4
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 //X-Fov
 //4040013c 00088144 01b01846

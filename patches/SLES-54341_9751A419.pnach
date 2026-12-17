@@ -3,7 +3,7 @@ gametitle=Dance Dance Revolution SuperNova SLES-54341
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 // 16:9
 patch=1,EE,0014f5a4,word,3c023f22 // 3c023f00

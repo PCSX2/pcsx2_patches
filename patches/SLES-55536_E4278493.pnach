@@ -3,7 +3,7 @@ gametitle=Disney/Pixar Cars - Race-O-Rama PAL-M SLES-55536 E4278493
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0014750c,word,3c063fc0 //3c064000 //Zoom
 patch=1,EE,00147540,word,080c4cd4 //Y-Fov
 patch=1,EE,00313350,word,460418c3

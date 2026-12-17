@@ -2,7 +2,7 @@ gametitle=50 Cent - Bulletproof (F)(SLES-53906)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Widescreen hack conversion
+description=Renders the game in 16:9 aspect ratio.
 author=Bigdemon
 //Gameplay 16:9
 

@@ -3,7 +3,7 @@ gametitle=FlatOut 2 [PAL-M4] (SLES_540.02) 3F0452DE
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,001B21A0,extended,3C013F94 //gameplay
 patch=1,EE,00233F50,extended,3C013F30
 patch=1,EE,00325628,extended,3C013F30

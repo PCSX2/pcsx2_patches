@@ -3,7 +3,7 @@ gametitle=Le Mans 24 Hours (PAL-M5) (SLES-50131) FEA030CB
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 // 16:9
 patch=1,EE,00322d84,word,080e7b49 // 3c033f80
 patch=1,EE,00322d88,word,00000000 // 27b001e0

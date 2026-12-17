@@ -2,7 +2,7 @@ gametitle=Bad Boys II (PAL-M) SLES-52362 5D0235B7
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 author=Arapapa
 //X-Fov
 patch=1,EE,002ea1bc,word,080e9f64 //46166302

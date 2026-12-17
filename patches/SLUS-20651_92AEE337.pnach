@@ -1,12 +1,9 @@
-[Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
-gsaspectratio=16:9
 gametitle = NBA Street Vol.2 (NTSC-U)
-author=Ko81e24wy
 
-// Widescreen 16:9
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=Ko81e24wy
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,208D6AA0,extended,3F400000
 patch=1,EE,208D6AD8,extended,3FA66666
 patch=1,EE,208D6ADC,extended,3FA66666
-
-

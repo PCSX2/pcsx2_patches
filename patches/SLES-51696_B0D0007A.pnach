@@ -3,5 +3,5 @@ gametitle=Dragon's Lair 3D - Special Edition (PAL-M) (SLES-51696)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=CRASHARKI
-description=Run the game at 16:9 Widescreen Aspect Ratio from the start.
+description=Enable native widescreen.
 patch=1,EE,004093E8,byte,1 //0
