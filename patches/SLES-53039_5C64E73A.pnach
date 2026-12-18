@@ -8,7 +8,7 @@ gametitle=Champions: Return to Arms * PAL-M4 * SLES-53039 * 5C64E73A
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0018AAB0,word,3C013F19 // 3C013F4C
 patch=1,EE,001952B4,word,3C013F19 // 3C013F4C
 patch=1,EE,0019A50C,word,3C013FE3 // 3C013FAA - render fix menu

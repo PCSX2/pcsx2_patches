@@ -3,7 +3,7 @@ gametitle=Garfield - Lasangna World Tour (PAL-M) (SLES-54817) 98317385
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=El_Patas
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Gameplay 16:9
 patch=1,EE,001c3a74,word,3c033f40 //3c033f80
 

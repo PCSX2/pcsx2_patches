@@ -3,7 +3,7 @@ gametitle=Mafia [PAL-F] (SLES-52280)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 //Gameplay 16:9
 patch=1,EE,20FFAD74,extended,3FAB0000 //3F800000 Vertical axis

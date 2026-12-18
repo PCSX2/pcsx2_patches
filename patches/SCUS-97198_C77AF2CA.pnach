@@ -3,7 +3,7 @@ gametitle=Sly Cooper (NTSC) (SCUS-97198)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=nemesis2000; Fixed by PsxFan107
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 
 //Widescreen by nemesis2000
 patch=1,EE,201436B0,word,3C013FDD

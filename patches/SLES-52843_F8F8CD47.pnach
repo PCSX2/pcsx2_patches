@@ -3,7 +3,7 @@ gametitle=Garfield (PAL-M) (SLES-52843) F8F8CD47
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Widescreen hack 16:9
 
 //Zoom

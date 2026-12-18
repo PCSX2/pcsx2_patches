@@ -3,7 +3,7 @@ gametitle=TMNT - Teenage Mutant Ninja Turtles (PAL-M5) (SLES-54478) D76BF975
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 // 16:9
 patch=1,EE,0041dde4,word,3c013f40 // 00000000 hor fov
 patch=1,EE,0041dde8,word,4481f000 // 00000000

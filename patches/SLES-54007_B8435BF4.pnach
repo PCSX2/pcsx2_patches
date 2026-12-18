@@ -3,7 +3,7 @@ gametitle=Cars [PAL-Spain] (SLES_540.07) B8435BF4
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=El_Patas
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 
 //Gameplay 16:9
 patch=1,EE,00116D50,word,3C033CAE //3C033C8E Zoom

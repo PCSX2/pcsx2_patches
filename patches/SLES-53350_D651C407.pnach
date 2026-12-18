@@ -1,0 +1,25 @@
+gametitle=Sonic Gems Collection (PAL-M) SLES-53350 D651C407 elf: S0.DAT Sonic the Fighters
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// SJ SetProjection (0x1f97c0): multiply C (horizontal projection scale) by 0.75 before storing
+patch=1,EE,001f97c4,word,3c013f40 // lui at, 0x3f40 (0.75)
+patch=1,EE,001f97c8,word,44810000 // mtc1 at, f0
+patch=1,EE,001f97cc,word,46006302 // mul.s f12, f12, f0
+patch=1,EE,001f97d0,word,ffbf0000 // sd ra, 0(sp)
+patch=1,EE,001f97d4,word,3c0201fb // lui v0, 0x1fb
+patch=1,EE,001f97d8,word,e44ce128 // swc1 f12, -0x1ed8(v0) (C)
+patch=1,EE,001f97dc,word,3c0201fb // lui v0, 0x1fb
+patch=1,EE,001f97e0,word,0c07e6e0 // jal 0x1f9b80
+patch=1,EE,001f97e4,word,e44de12c // swc1 f13, -0x1ed4(v0) (D)
+patch=1,EE,001f97e8,word,dfbf0000 // ld ra, 0(sp)
+patch=1,EE,001f97ec,word,0000102d // move v0, zero
+patch=1,EE,001f97f0,word,03e00008 // jr ra
+patch=1,EE,001f97f4,word,27bd0010 // addiu sp, sp, 0x10
+// SJ init defaults (0x1f9900): default C = 384.0 instead of 512.0 (D stays 512.0)
+patch=1,EE,001f996c,word,3c0443c0 // lui a0, 0x43c0 (384.0)
+patch=1,EE,001f9980,word,3c034400 // lui v1, 0x4400 (512.0)
+patch=1,EE,001f9984,word,ac43e12c // sw v1, -0x1ed4(v0) (D)
+patch=1,EE,001f9988,word,ac40e130 // sw zero, -0x1ed0(v0)

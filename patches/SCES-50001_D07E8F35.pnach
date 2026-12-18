@@ -3,7 +3,7 @@ gametitle=Tekken Tag Tournament (PAL-M5) (SCES-50001) D07E8F35 v2.00
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0034b014,word,3c013f40
 patch=1,EE,0034b018,word,44810000
 patch=1,EE,0034b020,word,4600c602

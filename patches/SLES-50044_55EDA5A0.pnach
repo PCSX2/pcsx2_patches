@@ -3,7 +3,7 @@ gametitle=Rayman Revolution (PAL-M5) (SLES-50044) 55EDA5A0
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht & ICUP321
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 // General Widescreen Fixes
 patch=1,EE,0018c6a0,word,4481f000 // 00000000
 patch=1,EE,0018c6a4,word,461e0842 // 00000000

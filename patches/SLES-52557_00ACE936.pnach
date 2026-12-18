@@ -3,7 +3,7 @@ gametitle=Crimson Sea 2 (PAL-F) (SLES-52557)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 // orginal NTSC-patch by sergx12
 // ported to PAL F, added widescreen support for 2player mode by elhecht

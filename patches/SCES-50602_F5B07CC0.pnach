@@ -3,7 +3,7 @@ gametitle=Monsterbedriften - Skrekkøya (PAL-NO) (SCES-50602)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+description=Renders the game in 16:9 aspect ratio.
 
 // 16:9
 patch=1,EE,0011a3f0,word,0808ad25 // c6010068 jump to code-inject 0022b494

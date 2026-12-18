@@ -3,7 +3,7 @@ gametitle=Sly Raccoon (PAL-M5) (SCES-50917)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 // 16:9
 patch=1,EE,001438b0,word,08086204 // e60c01f0
 patch=1,EE,001438b4,word,00000000 // 46020842

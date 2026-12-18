@@ -3,7 +3,7 @@ gametitle=SpongeBob and Friends - Battle for Volcano Island (E)(SLES-54521)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+description=Renders the game in 16:9 aspect ratio.
 //Zoom
 //003f023c 00a08144 f41a0a0c
 patch=1,EE,00286ca0,word,3c013f69 //3c013f00

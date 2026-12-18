@@ -1,7 +1,7 @@
 gametitle=Alone in the Dark (SLUS-21690)
 
 [Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 gsaspectratio=16:9
 
 patch=1,EE,0035039c,word,46000003

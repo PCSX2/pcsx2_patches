@@ -3,7 +3,7 @@ gametitle=Pro Evolution Soccer 2014 (PAL-M) SLES-55673 30C013A3
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa & El_Patas
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,001043FC,word,3C013F40 //00000000
 patch=1,EE,00104400,word,44810000 //00000000
 patch=1,EE,00104408,word,4600C602 //00000000

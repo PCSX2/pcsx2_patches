@@ -2,8 +2,42 @@ gametitle=Gran Turismo 4 [SCUS-97328] (U)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=Aero_
-description=Corrects the text aspect ratio when 16:9 is selected.
+author=CRASHARKI & Aero_
+description=Enable enhanced native widescreen. (Original widescreen stretches the text font; Enhanced adjusts its width.)
+
+// --- Native widescreen activation (CRASHARKI) ---
+patch=1,EE,204390D0,extended,24020001 // addiu v0,zero,1
+patch=1,EE,204390D4,extended,03E00008 // jr ra
+patch=1,EE,204390D8,extended,00000000 // nop
+patch=1,EE,204391C8,extended,27BDFFE0 // addiu sp,sp,-32
+patch=1,EE,204391CC,extended,FFBF0018 // sd ra,24(sp)
+patch=1,EE,204391D0,extended,24050001 // addiu a1,zero,1 (wide mode)
+patch=1,EE,204391D4,extended,0C10E442 // jal 0x00439108
+patch=1,EE,204391D8,extended,0000302D // daddu a2,zero,zero
+patch=1,EE,204391DC,extended,DFBF0018 // ld ra,24(sp)
+patch=1,EE,204391E0,extended,03E00008 // jr ra
+patch=1,EE,204391E4,extended,27BD0020 // addiu sp,sp,32
+patch=1,EE,20439108,extended,3C020062 // lui v0,0x0062
+patch=1,EE,2043910C,extended,10000017 // beq zero,zero,0x0043916C
+patch=1,EE,20439110,extended,24432EC0 // addiu v1,v0,0x2EC0 (wide table)
+patch=1,EE,20436DA0,extended,00000000 // nop (always select wide camera params)
+patch=1,EE,20437110,extended,27BDFFF0 // addiu sp,sp,-16
+patch=1,EE,20437114,extended,FFBF0000 // sd ra,0(sp)
+patch=1,EE,20437118,extended,24050001 // addiu a1,zero,1 (force wide)
+patch=1,EE,2043711C,extended,AC850014 // sw a1,0x14(a0) (store wide flag)
+patch=1,EE,20437120,extended,8C461388 // lw a2,0x1388(a0)
+patch=1,EE,20437124,extended,38C60001 // xori a2,a2,1
+patch=1,EE,20437128,extended,2CC60001 // sltiu a2,a2,1
+patch=1,EE,2043712C,extended,0C10E472 // jal 0x004391C8
+patch=1,EE,20437130,extended,24840024 // addiu a0,a0,0x24 (delay slot)
+patch=1,EE,20437134,extended,DFBF0000 // ld ra,0(sp)
+patch=1,EE,20437138,extended,03E00008 // jr ra
+patch=1,EE,2043713C,extended,27BD0010 // addiu sp,sp,16
+patch=1,EE,20436464,extended,AE050014 // sw a1,0x14(s0)
+patch=1,EE,20438C6C,extended,AE020044 // sw v0,0x44(s0)
+patch=1,EE,20180194,extended,24050001 // addiu a1,zero,1 (was: lw a1,0x14(v0))
+
+// --- Text aspect correction (Aero_) ---
 patch=1,EE,20492A30,extended,08125570 // j 004955C0
 patch=1,EE,204955C0,extended,3C090061 // lui t1,0x0061 : Widescreen Mode 1st-Half of Memory Address
 patch=1,EE,204955C4,extended,352984F0 // ori t1,0x84F0 : Widescreen Mode 2nd-Half of Memory Address

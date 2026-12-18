@@ -1,0 +1,8 @@
+gametitle=Legend of Spyro, The - Dawn of the Dragon (Scandinavia)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+patch=1,EE,00759148,word,3FE38E39
+patch=1,EE,003AF0F8,word,24110001

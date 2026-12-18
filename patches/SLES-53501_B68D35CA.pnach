@@ -3,7 +3,7 @@ gametitle=Star Wars - Battlefront 2 PAL-M SLES-53501 B68D35CA
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=nemesis2000 and Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Game changes ELF on boot to SWBFRNT2.ELF with active CRC B68D35CA
 //Widescreen hack 16:9
 //00000000 00000000 83051646 00000000

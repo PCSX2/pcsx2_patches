@@ -3,7 +3,7 @@ gametitle=Mercenaries: Playground of Destruction [PAL-M2-Spa-Ita] (SLES_530.08) 
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=El_Patas
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 // 16:9
 patch=1,EE,0033b098,word,3c013f40 //00000000 hor fov
 

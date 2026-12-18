@@ -1,7 +1,13 @@
-gametitle=Legend of Spyro, The - The Eternal Night (SLES-54816)
+gametitle=Legend of Spyro, The - The Eternal Night (Russia)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+patch=1,EE,001245B8,word,24020001
 
 [50 FPS]
-author=asasega + CRASHARKI + manakoDE
+author=asasega, CRASHARKI & manakoDE
 description=Patches the game to run at 50 FPS.
 patch=1,EE,20124310,word,28420001 //28420002
 patch=1,EE,2012442C,word,28420001 //28420002
