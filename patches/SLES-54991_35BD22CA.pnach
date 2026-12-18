@@ -1,17 +1,22 @@
-gametitle=Nicktoons - Attack of the Toybots (E)(SLES-54991)
+gametitle=SpongeBob and Friends - Attack of the Toybots (Europe)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=Arapapa
+author=Arapapa & CRASHARKI
 description=Renders the game in 16:9 aspect ratio.
-//Zoom
-patch=1,EE,0012a828,word,3c013f80 //3c013f40
-
-//Y-Fov
-//0c00a1e7 22004014
-patch=1,EE,002774f0,word,08030000 //e7a1000c
-patch=1,EE,000c0000,word,3c013f40
-patch=1,EE,000c0004,word,4481f000
-patch=1,EE,000c0008,word,461e0f83
-patch=1,EE,000c000c,word,e7be000c
-patch=1,EE,000c0010,word,0809dd3d
+// 1) Enables the engine's native widescreen flag:
+patch=1,EE,00278450,word,AE060020
+// 2) Fixes the "Press Start" screen:
+patch=1,EE,0015396C,word,24040000
+// 3) Fixes the copyright/legal screen:
+patch=1,EE,0014AF20,word,24A5B378
+// 4) 3D Hor+:
+// Zoom
+patch=1,EE,0012A828,word,3C013F80
+// Y-Fov
+patch=1,EE,002774F0,word,08030000
+patch=1,EE,000C0000,word,3C013F40
+patch=1,EE,000C0004,word,44810000
+patch=1,EE,000C0008,word,46000803
+patch=1,EE,000C000C,word,E7A0000C
+patch=1,EE,000C0010,word,0809DD3D

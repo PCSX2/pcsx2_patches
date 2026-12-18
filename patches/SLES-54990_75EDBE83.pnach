@@ -1,0 +1,22 @@
+gametitle=Nicktoons - Attack of the Toybots (Europe, Australia)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=Arapapa & CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// 1) Enables the engine's native widescreen flag:
+patch=1,EE,00278170,word,AE060020
+// 2) Fixes the "Press Start" screen:
+patch=1,EE,00153574,word,24040000
+// 3) Fixes the copyright/legal screen:
+patch=1,EE,0014ABC0,word,24A58F70
+// 4) 3D Hor+:
+// Zoom
+patch=1,EE,0012A828,word,3C013F80
+// Y-Fov
+patch=1,EE,00277210,word,08030000
+patch=1,EE,000C0000,word,3C013F40
+patch=1,EE,000C0004,word,44810000
+patch=1,EE,000C0008,word,46000803
+patch=1,EE,000C000C,word,E7A0000C
+patch=1,EE,000C0010,word,0809DC85
