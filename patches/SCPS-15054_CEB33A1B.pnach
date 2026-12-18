@@ -1,0 +1,22 @@
+gametitle=Chain Dive (NTSC-J) (SCPS-15054) CEB33A1B
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=blobdash
+description=Widescreen Hack (menus and HUD stretched, requires reset)
+
+// unclip
+patch=1,EE,00233484,word,3C0143D6
+// main projection scaler
+patch=1,EE,0036B3DC,word,3F19999A
+patch=1,EE,0036B3E8,word,3F19999A
+patch=1,EE,00367400,word,3F19999A
+// i3d viewport scaler
+patch=1,EE,0035AAC0,word,C2555555
+patch=1,EE,0035AAC4,word,42555555
+
+[No-Interlacing]
+gsinterlacemode=1
+author=Mensa
+patch=1,EE,2023773C,word,00000000
+patch=1,EE,202377C4,word,00000000
