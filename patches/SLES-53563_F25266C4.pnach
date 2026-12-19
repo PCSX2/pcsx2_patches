@@ -1,0 +1,29 @@
+gametitle=SpongeBob SquarePants and Friends Unite! (Europe)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// --- 3D field of view (code patch in the projection builder).
+patch=1,EE,003B1AD8,word,3c013f69
+
+// Second branch of the same FOV code.
+patch=1,EE,003B1B30,word,3c013f69
+
+// --- 3D projection scale correction.
+patch=1,EE,003B1B00,word,08030000
+patch=1,EE,000C0000,word,3c013f40
+patch=1,EE,000C0004,word,4481f000
+patch=1,EE,000C0008,word,461e0f83
+patch=1,EE,000C000C,word,e7be000c
+patch=1,EE,000C0010,word,080ec6c1
+patch=1,EE,000C0014,word,00000000
+
+// The same two patches for the second FOV branch.
+patch=1,EE,003B1B60,word,08030008
+patch=1,EE,000C0020,word,3c013f40
+patch=1,EE,000C0024,word,4481f000
+patch=1,EE,000C0028,word,461e0f83
+patch=1,EE,000C002C,word,e7be000c
+patch=1,EE,000C0030,word,080ec6d9
+patch=1,EE,000C0034,word,00000000
