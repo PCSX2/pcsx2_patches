@@ -6,4 +6,23 @@ author=nemesis2000
 patch=1,EE,0012a118,word,3c013f40
 patch=1,EE,0012a11c,word,34210000
 
+[Skip intro videos]
+author=Claude
+description=Goes straight from the Namco logo to the title screen, skipping the THX video, the "Produced by NAMCO" card and the opening movie.
+// After the logo screen, request scene 6 (title) instead of scene 0x1E (boot video).
+patch=1,EE,0019a65c,word,24040006 // was 2404001e
+// Always set the "return to title" mode that the end of the skipped THX scene would have set.
+patch=1,EE,0019a5ec,word,00000000 // was 10600003
 
+[Shorten startup logos]
+author=Claude
+description=Cuts the two logo screens shown at boot to a brief flash. The first one still waits for the game to finish loading.
+// First logo: no fade-in, minimum display 1 frame instead of 120, fade-out 10 frames instead of 60.
+patch=1,EE,00198cf4,word,24050000 // was 2405003c
+patch=1,EE,00198d1c,word,24050000 // was 2405003c
+patch=1,EE,00198e58,word,28430001 // was 28430078
+patch=1,EE,00198e94,word,2405000a // was 2405003c
+// Second logo: no fade-in, display 1 frame instead of 181, fade-out 10 frames instead of 60.
+patch=1,EE,00199f5c,word,24050000 // was 2405003c
+patch=1,EE,00199f88,word,28620001 // was 286200b5
+patch=1,EE,00199fa0,word,2404000a // was 2404003c
