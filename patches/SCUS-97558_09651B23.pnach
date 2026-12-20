@@ -1,0 +1,12 @@
+gametitle=Jak and Daxter - The Lost Frontier (USA)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// MEMCARD_GetWideScreenFromMemcard returns 1.
+patch=1,EE,21DE818C,extended,24020001
+// Force MCP_WideScreenMaster = 1 so widescreen is always on.
+patch=1,EE,01E3F2E8,extended,00000001
+// Force g_AspectRatioID = 1 (16:9) at boot.
+patch=1,EE,21E3FD9C,extended,00000001
