@@ -8,7 +8,7 @@ description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0035C68C,word,0C0F5AB1
 patch=1,EE,0035C690,word,00000000
 patch=1,EE,0035C698,word,00000000
-// Main menu is detected through zMenuRunning (0x0050EB60).
+// Main menu is detected through zMenuRunning.
 patch=1,EE,003D6AC4,word,3C080051
 patch=1,EE,003D6AC8,word,8D09EB60
 patch=1,EE,003D6ACC,word,15200007
@@ -24,6 +24,21 @@ patch=1,EE,003D6AF0,word,46011082
 patch=1,EE,003D6AF4,word,E7A2002C
 patch=1,EE,003D6AF8,word,03E00008
 patch=1,EE,003D6AFC,word,E7A00028
+// 3D bamboo frames of menus and pause drawn by xModelRender2D fix.
+patch=1,EE,001F0A34,word,0C100459
+patch=1,EE,00401164,word,E7A60104
+patch=1,EE,00401168,word,8E880008
+patch=1,EE,0040116C,word,3C093F33
+patch=1,EE,00401170,word,35293333
+patch=1,EE,00401174,word,0109402B
+patch=1,EE,00401178,word,15000005
+patch=1,EE,0040117C,word,00000000
+patch=1,EE,00401180,word,3C083F40
+patch=1,EE,00401184,word,44884000
+patch=1,EE,00401188,word,46083202
+patch=1,EE,0040118C,word,E7A80104
+patch=1,EE,00401190,word,0807C28E
+patch=1,EE,00401194,word,00000000
 
 [480p Mode]
 gsinterlacemode=1
