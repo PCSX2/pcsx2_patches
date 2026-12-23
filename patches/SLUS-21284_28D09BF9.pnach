@@ -27,3 +27,9 @@ patch=1,EE,000C0028,word,461e0f83
 patch=1,EE,000C002C,word,e7be000c
 patch=1,EE,000C0030,word,080eb813
 patch=1,EE,000C0034,word,00000000
+
+[Unlock Cross Save Bonuses]
+author=CRASHARKI
+description=Unlocks the 3 Nickelodeon Cross Save Bonuses (Character Skins, Concept Art Gallery, Cheats).
+patch=1,EE,00333A18,word,24060007
+patch=1,EE,00108B64,word,24050007
