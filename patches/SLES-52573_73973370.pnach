@@ -3,7 +3,7 @@ gametitle=Conflict - Global Storm (PAL-M) (SLES-52573) 73973370
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //X-Fov 4:3 Screen
 //aa3f013c 93a92134 00888144
 patch=1,EE,003f028c,word,3c013fe3 //3c013faa

@@ -3,7 +3,7 @@ gametitle=Sly Cooper 2 - Band of Thieves (SCKA-20044)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=nemesis2000 & PsxFan107 (NTSC-K by Arapapa)
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 
 // Widescreen by nemesis2000
 patch=1,EE,0014dfc0,word,3c013fdd //3c013fa6

@@ -3,7 +3,7 @@ gametitle=Metal Arms - Glitch in the System (U)(SLUS-20786)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 
 //Zoom
 //803f013c 00508144 c2190646

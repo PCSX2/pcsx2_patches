@@ -3,7 +3,7 @@ gametitle=Echo Night: Beyond [PAL] (SLES_534.14) BBF8C3D6
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=El_Patas and Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Force turn on Internal Widescreen
 //01 00 00 00 00 00 00 3F
 patch=1,EE,202b4001,byte,00000001

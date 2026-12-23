@@ -3,7 +3,7 @@ gametitle=Tekken 5 (PAL-M5) SCES-53202 C2D29D42 "Devil Within/Arcade" TK5DATA4.B
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,E002000F,extended,0012C888 //Devil Within
 patch=1,EE,2041F714,extended,3F400000
 patch=1,EE,202AEED8,extended,3FDDA51A

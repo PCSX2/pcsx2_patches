@@ -3,7 +3,7 @@ gametitle=Blood Omen 2: The Legacy of Kain Series (SLES-50771) 06DCCAF4
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=pavachan & nemesis2000
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 //gameplay (based on pavachan elf hack)
 patch=1,EE,00310ba0,word,3c013fe3
 patch=1,EE,00310ba4,word,34218e38

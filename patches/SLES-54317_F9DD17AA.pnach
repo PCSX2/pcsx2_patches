@@ -3,7 +3,7 @@ gametitle=Ghost Rider (PAL-M) SLES-54317 F9DD17AA
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Enable native widescreen
+description=Enable native widescreen.
 patch=1,EE,006CE4C0,extended,01
 
 [Remove Blackbars]

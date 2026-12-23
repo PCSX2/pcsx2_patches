@@ -3,7 +3,7 @@ gametitle=Jeremy McGrath Supercross World (SLES-50209 05BEDF8F)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=0,EE,001BE90C,word,3C0243D6
 patch=0,EE,001BE924,word,3C0243D6
 patch=0,EE,00233B40,word,3C023F40

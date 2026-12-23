@@ -1,0 +1,51 @@
+gametitle=SpongeBob SquarePants - Battle for Bikini Bottom (PAL) (v2.00) (SLES-51968)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// Main menu (MNU3) renders in Vert-; gameplay and cutscenes render in Hor+.
+patch=1,EE,0035D3AC,word,0C100790
+patch=1,EE,0035D3B0,word,00000000
+patch=1,EE,0035D3B8,word,00000000
+// Main menu is detected through zMenuRunning.
+patch=1,EE,00401E40,word,3C080051
+patch=1,EE,00401E44,word,8D09F260
+patch=1,EE,00401E48,word,15200007
+patch=1,EE,00401E4C,word,00000000
+patch=1,EE,00401E50,word,00000000
+patch=1,EE,00401E54,word,46000882
+patch=1,EE,00401E58,word,460100C3
+patch=1,EE,00401E5C,word,E7A2002C
+patch=1,EE,00401E60,word,03E00008
+patch=1,EE,00401E64,word,E7A30028
+patch=1,EE,00401E68,word,46000882
+patch=1,EE,00401E6C,word,46011082
+patch=1,EE,00401E70,word,E7A2002C
+patch=1,EE,00401E74,word,03E00008
+patch=1,EE,00401E78,word,E7A00028
+// 3D bamboo frames of menus and pause drawn by xModelRender2D fix.
+patch=1,EE,001F17C4,word,0C1007B9
+patch=1,EE,00401EE4,word,E7A60104
+patch=1,EE,00401EE8,word,8E880008
+patch=1,EE,00401EEC,word,3C093F33
+patch=1,EE,00401EF0,word,35293333
+patch=1,EE,00401EF4,word,0109402B
+patch=1,EE,00401EF8,word,15000005
+patch=1,EE,00401EFC,word,00000000
+patch=1,EE,00401F00,word,3C083F40
+patch=1,EE,00401F04,word,44884000
+patch=1,EE,00401F08,word,46083202
+patch=1,EE,00401F0C,word,E7A80104
+patch=1,EE,00401F10,word,0807C5F2
+patch=1,EE,00401F14,word,00000000
+
+[480p Mode]
+gsinterlacemode=1
+author=Bigdemon
+description=SDTV 480p mode at start.
+patch=1,EE,0026435c,word,24050000
+patch=1,EE,00264360,word,24060050
+patch=1,EE,002636a8,word,24060050
+patch=1,EE,002636ac,word,24050000
+patch=1,EE,00102254,word,3c090010

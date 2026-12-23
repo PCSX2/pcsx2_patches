@@ -3,7 +3,7 @@ gametitle=Disney-Pixar Toy Story 3 (PAL-M) (SLES-55622) EA6A9029
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Zoom fix (Internal Widescreen)
 //aa3f033c 0040023c 713d6334
 patch=1,EE,004f6ee8,word,3c033f80

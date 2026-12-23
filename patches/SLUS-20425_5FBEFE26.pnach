@@ -1,0 +1,25 @@
+gametitle=SpongeBob - Revenge of the Flying Dutchman (USA)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// Scales the camera right axis in the final camera packet so the 4:3 image is widened horizontally (FOV x4/3).
+// Keeps lighting unchanged.
+patch=1,EE,002bc47c,word,08030000
+patch=1,EE,000c0000,word,8e080144
+patch=1,EE,000c0004,word,3c0a3faa
+patch=1,EE,000c0008,word,354aaaab
+patch=1,EE,000c000c,word,448a0000
+patch=1,EE,000c0010,word,c5010000
+patch=1,EE,000c0014,word,46000842
+patch=1,EE,000c0018,word,e5010000
+patch=1,EE,000c001c,word,c5010004
+patch=1,EE,000c0020,word,46000842
+patch=1,EE,000c0024,word,e5010004
+patch=1,EE,000c0028,word,c5010008
+patch=1,EE,000c002c,word,46000842
+patch=1,EE,000c0030,word,e5010008
+patch=1,EE,000c0034,word,dfbf0020
+patch=1,EE,000c0038,word,080af121
+patch=1,EE,000c003c,word,00000000

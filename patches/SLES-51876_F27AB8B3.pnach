@@ -3,7 +3,7 @@ gametitle=Medal of Honor - Rising Sun (PAL-S) SLES-51876 F27AB8B3
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=nemesis2000
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,003a3910,word,3f100000
 patch=1,EE,001b9110,word,3c013f50
 patch=1,EE,001b9114,word,44810800

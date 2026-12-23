@@ -3,7 +3,7 @@ gametitle=Metal Gear Solid 3 - Snake Eater (PAL-S) SLES-82026 98D4BC93
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,00203FAC,word,3F400000 //3F800000
 patch=1,EE,E00367C8,extended,004B6640
 patch=1,EE,204B6638,extended,3FB00000

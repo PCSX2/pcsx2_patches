@@ -3,7 +3,7 @@ gametitle=Torrente 3 - El Protector (PAL-S) SLES-53979 E71273AC
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa, ported by PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,00253B28,word,08123684
 patch=1,EE,0048DA10,word,3C013F40
 patch=1,EE,0048DA14,word,4481F000

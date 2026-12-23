@@ -3,7 +3,7 @@ gametitle=Crash of the Titans (PAL-M) SLES-54841 ECA6BFC5
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=CRASHARKI
-description=Run the game at 16:9 Widescreen Aspect Ratio from the start.
+description=Enable native widescreen.
 patch=1,EE,21BD8268,byte,1 //00000000 //In-game option
 patch=1,EE,21BD82A0,extended,3F020000 //3F100000 //Zoom 1
 patch=1,EE,21BD82A8,word,3F000000 //3F2AAAAA //Zoom 2

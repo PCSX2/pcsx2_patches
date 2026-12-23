@@ -1,20 +1,19 @@
-//gametitle=Jak 3 (U)(SCUS-97330)
+gametitle=Jak 3 (U)(SCUS-97330)
 
-//[Widescreen 16:9]
-//gsaspectratio=16:9
-//author=ElHecht (NTSC-U by Arapapa). Disabled due to causing black texture flickering in desert areas.
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=ElHecht (NTSC-U by Arapapa).
+description=Enable native widescreen.
+//71601400 014c1400 054c1400
+patch=1,EE,207D5F68,extended,0014867D // 00146071 force native 16:9 mode
 
-// 16:9
+// Disabled due to causing black texture flickering in desert areas.
 //003f033c 00008344 00088744
 //patch=1,EE,2030aec8,extended,3c033f1f // 3c033f00 zoom
 
-//71601400 014c1400 054c1400
-//patch=1,EE,207D5F68,extended,0014867D // 00146071 force native 16:9 mode
-
-//menu fix
+// menu fix
 //patch=1,EE,20C15680,extended,43A90000 // 436E33F5
 //patch=1,EE,20C178C0,extended,43420000 // 43082F0F
-
 
 //patch=1,EE,20AC3B60,extended,42860000 // 429E0000
 //patch=1,EE,20AC3BA0,extended,42860000 // 429E0000

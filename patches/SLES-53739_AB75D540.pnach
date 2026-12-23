@@ -3,7 +3,7 @@ gametitle=Disney's: Chicken Little [PAL] (SLES_537.39) AB75D540
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=El_Patas
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 
 //Gameplay 16:9 (Memory Hack)
 patch=1,EE,205D27AC,extended,3FE38E32 //3FAAAAAB (Increases hor. axis)

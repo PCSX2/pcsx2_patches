@@ -2,8 +2,8 @@ gametitle=Grand Theft Auto: Liberty City Stories (SLES_541.35)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=Some Chump + CRASHARKI
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio. (Original widescreen fix by nemesis2000)
+author=Some Chump & CRASHARKI
+description=Enable enhanced native widescreen. (Original widescreen fix by nemesis2000)
 
 //widescreen fix
 patch=1,EE,00291990,word,468010a0

@@ -3,7 +3,7 @@ gametitle=Metal Gear Solid 3: Subsistence [PAL-Spain] (SLES_820.48) (Disc 1 of 3
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta & El_Patas
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,20205D4C,extended,3F400000 //3F800000 (Increases horiz. axis)
 patch=1,EE,E00367C8,extended,004CFC50
 patch=1,EE,204CFC48,extended,3FB00000
