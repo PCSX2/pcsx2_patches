@@ -148,3 +148,7 @@ patch=0,EE,202AAC54,extended,00000000 //nop
 patch=0,EE,202AB394,extended,00000000 //nop
 patch=0,EE,202AB3C4,extended,00000000 //nop
 
+[Remove Heat Haze]
+author=NotRob
+description=Turns off the full-screen heat wave effect in hot, sunny weather. The underwater wobble and the shimmer over fires stay.
+patch=0,EE,205161A8,extended,10000007 // 45010007
