@@ -8,3 +8,10 @@ author=Arapapa
 patch=1,EE,20429870,word,3fc0d938 // 3f90a3d7
 
 
+[60 FPS]
+author=NotRob
+description=Unlocks 60 FPS and runs the game's simulation in 1/60 s steps so speed stays normal. If it can't hold 60, set EE Cycle Rate to 180% in the game's properties.
+// Reference: https://github.com/Gabominated/PCSX2/blob/main/PCSX2%20Patches/SLUS-21388_7C006C52.pnach
+patch=1,EE,001DD408,word,0000102D // 8C428020
+patch=1,EE,001FA690,word,3C013C88 // 3C013D08
+patch=1,EE,001FA700,word,3C013C88 // 3C013D08
