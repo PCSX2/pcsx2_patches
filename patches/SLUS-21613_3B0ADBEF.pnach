@@ -4,3 +4,46 @@ gametitle=Manhunt 2 (NTSC-U) (SLUS-21613)
 author=asasega
 description=Patches the game to run at 60 FPS.
 patch=1,EE,20370DA8,word,24020001
+
+[Head Explosions (All Weapons)]
+author=NotRob
+description=Lets every weapon pop heads, not just guns (same change as the Wii AO Edition).
+// Same change as ConnorrrGaming's Manhunt 2 AO Edition for Wii, redone for the PS2 version
+// Reference: https://github.com/ConnorrrGaming/Manhunt_2_AO_Edition_For_Wii
+patch=1,EE,00228074,word,24020003 // 0C0D8D92 class check
+
+[No Movement Camera Shake]
+author=NotRob
+description=Removes camera sway while standing, sneaking, running, sprinting and crawling.
+patch=1,EE,0031C8F8,word,44806000 // C7AC0010 CAM_SHAKE_LAT_STAND
+patch=1,EE,0031C938,word,44806000 // C7AC0010 CAM_SHAKE_ROLL_STAND
+patch=1,EE,0031C978,word,44806000 // C7AC0010 CAM_SHAKE_LAT_SNEAKWALK
+patch=1,EE,0031C9B8,word,44806000 // C7AC0010 CAM_SHAKE_ROLL_SNEAKWALK
+patch=1,EE,0031C9F8,word,44806000 // C7AC0010 CAM_SHAKE_LAT_SNEAKRUN
+patch=1,EE,0031CA38,word,44806000 // C7AC0010 CAM_SHAKE_ROLL_SNEAKRUN
+patch=1,EE,0031CA78,word,44806000 // C7AC0010 CAM_SHAKE_LAT_SPRINT
+patch=1,EE,0031CAB8,word,44806000 // C7AC0010 CAM_SHAKE_ROLL_SPRINT
+patch=1,EE,0031CAF8,word,44806000 // C7AC0010 CAM_SHAKE_LAT_CRAWL
+patch=1,EE,0031CB38,word,44806000 // C7AC0010 CAM_SHAKE_ROLL_CRAWL
+
+[No Execution Camera Shake]
+author=NotRob
+description=Removes camera shake during executions.
+patch=1,EE,0031CB78,word,44806000 // C7AC0010 CAM_SHAKE_LAT_EXECUTION
+patch=1,EE,0031CBB8,word,44806000 // C7AC0010 CAM_SHAKE_ROLL_EXECUTION
+
+[No Film Grain]
+author=NotRob
+description=Turns off the art filter grain overlay.
+patch=1,EE,0031C3F4,word,AC40CA38 // 0C09E040 ENABLE_FILTER_ART
+
+[No VHS Glitch]
+author=NotRob
+description=Stops the random VHS distortion.
+patch=1,EE,0031D16C,word,00000000 // 0C09DEA8 VSYNC prob parse
+patch=1,EE,003FC888,word,00000000 // 3C75C28F VSYNC prob default
+
+[No Noise Effect]
+author=NotRob
+description=Turns off the static/noise overlay that every level switches on (ENABLE_NOISE 1 in each LVLSETUP.INI). Applies when a level loads, so load a save or restart the level after ticking it.
+patch=1,EE,0031C098,word,AE200000 // 0C09DECE ENABLE_NOISE parse -> store 0
