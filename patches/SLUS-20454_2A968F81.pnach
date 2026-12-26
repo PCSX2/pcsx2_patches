@@ -8,3 +8,9 @@ author=nemesis2000
 patch=1,EE,001ccdc8,word,a2740bcc
 
 
+[60 FPS]
+author=NotRob
+description=Forces the game's own frame rate setting to 60 instead of dropping to 30. The engine scales its timing to this value so speed stays normal. If it can't hold 60, set EE Cycle Rate to 180% in the game's properties.
+// Reference: https://github.com/PeterDelta/PCSX2/blob/main/patches/SLES-51203_F1370E83.pnach
+patch=1,EE,001CC48C,word,3C014270 // 3C0141F0
+patch=1,EE,001CC464,word,3C014248 // 3C0141C8
