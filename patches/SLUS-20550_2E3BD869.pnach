@@ -1,0 +1,35 @@
+gametitle=True Crime - Streets of L.A. (NTSC-U) SLUS-20550 2E3BD869 TC.ELF
+
+[60 FPS]
+author=PeterDelta, NotRob
+description=Unlocks 60 FPS. Menus may run faster than normal. If it can't hold 60, set EE Cycle Rate to 180% in the game's properties.
+// US version of PeterDelta's patch for the European release
+// Reference: https://github.com/PeterDelta/PCSX2/blob/main/patches/SLES-51754_29E9D83C.pnach
+patch=1,EE,001024A0,word,24040001 // 24040002
+
+[Widescreen 16:9]
+author=NotRob
+description=Turns on the game's own built-in widescreen mode and switches PCSX2 to 16:9.
+gsaspectratio=16:9
+patch=1,EE,0018E310,word,24020001 // 848209BE
+patch=1,EE,001BF544,word,24030001 // 844309BE
+patch=1,EE,0031BBE0,word,24020001 // 846209BE
+patch=1,EE,0031C154,word,24030001 // 844309BE
+patch=1,EE,0031C59C,word,24030001 // 844309BE
+patch=1,EE,00332CF8,word,24050001 // 844509BE
+
+[No Invert On Foot]
+author=NotRob
+description=Makes left/right on the right stick turn the right way when looking around on foot. Driving is left as normal.
+patch=1,EE,00298BAC,word,00052823 // 2402FFFF
+patch=1,EE,00298BB0,word,24A3FFD8 // 2483FFA8
+patch=1,EE,00298BB4,word,28A20001 // 0045102A
+patch=1,EE,00298BB8,word,24B10028 // 2491FF58
+
+[No Invert Aiming]
+author=NotRob
+description=Makes left/right on the right stick turn the right way while aiming a gun.
+patch=1,EE,002C9CE4,word,00052823 // 2402FFFF
+patch=1,EE,002C9CE8,word,24A3FFD8 // 2483FFA8
+patch=1,EE,002C9CEC,word,28A20001 // 0045102A
+patch=1,EE,002C9CF0,word,24B50028 // 2495FF58
