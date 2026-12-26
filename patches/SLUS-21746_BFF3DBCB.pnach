@@ -1,0 +1,17 @@
+gametitle=Call of Duty - World at War - Final Fronts (NTSC-U) SLUS-21746 BFF3DBCB
+
+[60 FPS]
+author=Gabominated, NotRob
+description=Raises the game's own frame limiter from 30 to 60. Game timing is based on this value, so speed stays normal. If it can't hold 60, set EE Cycle Rate to 130% or higher in the game's properties.
+// Frame limiter fix by Gabominated, 50 Hz line by NotRob
+// Reference: https://github.com/Gabominated/PCSX2/blob/main/PCSX2%20Patches/SLUS-21746_BFF3DBCB.pnach
+patch=1,EE,00420998,word,3C014270 // 3C0141F0 frame limiter target 30.0 -> 60.0
+patch=1,EE,004209BC,word,3C014248 // 3C0141C8 50 Hz path 25.0 -> 50.0
+
+[Widescreen 16:9]
+author=NotRob
+description=Turns on the game's own built-in widescreen mode (wider field of view) and switches PCSX2 to 16:9.
+gsaspectratio=16:9
+patch=1,EE,003CF684,word,10000014 // 10400014 startup always takes the widescreen path
+patch=1,EE,003D04E4,word,24020001 // 9062000B options always apply widescreen
+patch=1,EE,004D993F,byte,01 // 00 widescreen flag
