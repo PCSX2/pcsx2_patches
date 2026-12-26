@@ -104,19 +104,67 @@ patch=0,EE,0015864C,word,8E24002C //R3 Button (Warning Signals)
 patch=0,EE,0015866C,word,8E240030 //L3 Button (Horn)
 
 [Input Uncertainty Fix]
+author=Giantvince1
 description=Live driving uses the raw steering, throttle, and brake values directly, skipping the replay compressor's rounding. WARNING: This can cause ALL future saved replays to drift from how you drove in-game as replay data is saved using a lossy algorithm!
-author=Giantvince1
-patch=1,EE,00158B20,word,8FB300BC
-patch=1,EE,00158B74,word,8FB100B4
-patch=1,EE,00158BC8,word,8FB200B8
+patch=0,EE,00158B20,word,8FB300BC
+patch=0,EE,00158B74,word,8FB100B4
+patch=0,EE,00158BC8,word,8FB200B8
 
-[Input Curve Fixes]
-description=Fix input curve for steering and throttle/brake to be fully linear. WARNING: This breaks replays that were saved BEFORE using this patch!
+[Linear Throttle and Brake]
 author=Giantvince1
-patch=1,EE,00158F00,word,100000B6
-patch=1,EE,00158F04,word,00409821
-patch=1,EE,001587A4,word,04410067
-patch=1,EE,001587A8,word,00000000
-patch=1,EE,001587AC,word,24420001
-patch=1,EE,001587B0,word,10000064
-patch=1,EE,001587B4,word,AE620000
+description=Fix throttle and brake to be fully linear. WARNING: This breaks replays that were saved BEFORE using this patch!
+patch=0,EE,00158F00,word,100000B6
+patch=0,EE,00158F04,word,00409821
+
+[Steering Curve Linear]
+author=Giantvince1
+description=Fix steering to be fully linear. Mutually exclusive with Steering Curve Exponential 1.75; do NOT enable both at the same time. WARNING: This breaks replays that were saved BEFORE using this patch!
+patch=0,EE,001587A4,word,04410067
+patch=0,EE,001587A8,word,00000000
+patch=0,EE,001587AC,word,24420001
+patch=0,EE,001587B0,word,10000064
+patch=0,EE,001587B4,word,AE620000
+
+[Steering Curve 1.75]
+author=Giantvince1
+description=Steering follows input^1.75 with no added deadzone. Mutually exclusive with Steering Curve Linear; do NOT enable both at the same time. WARNING: This breaks replays that were saved BEFORE using this patch!
+patch=0,EE,001587A4,word,04410002
+patch=0,EE,001587A8,word,00000000
+patch=0,EE,001587AC,word,24420001
+patch=0,EE,001587B0,word,44820000
+patch=0,EE,001587B4,word,00000000
+patch=0,EE,001587B8,word,46800020
+patch=0,EE,001587BC,word,46000045
+patch=0,EE,001587C0,word,3C013C01
+patch=0,EE,001587C4,word,34210204
+patch=0,EE,001587C8,word,44811000
+patch=0,EE,001587CC,word,00000000
+patch=0,EE,001587D0,word,46020842
+patch=0,EE,001587D4,word,46010084
+patch=0,EE,001587D8,word,46020842
+patch=0,EE,001587DC,word,46020084
+patch=0,EE,001587E0,word,46020842
+patch=0,EE,001587E4,word,3C0142FE
+patch=0,EE,001587E8,word,34210000
+patch=0,EE,001587EC,word,44811000
+patch=0,EE,001587F0,word,00000000
+patch=0,EE,001587F4,word,46020842
+patch=0,EE,001587F8,word,3C013F00
+patch=0,EE,001587FC,word,34210000
+patch=0,EE,00158800,word,44811000
+patch=0,EE,00158804,word,00000000
+patch=0,EE,00158808,word,46020840
+patch=0,EE,0015880C,word,46000864
+patch=0,EE,00158810,word,44010800
+patch=0,EE,00158814,word,00000000
+patch=0,EE,00158818,word,04410002
+patch=0,EE,0015881C,word,00000000
+patch=0,EE,00158820,word,00010823
+patch=0,EE,00158824,word,10000047
+patch=0,EE,00158828,word,AE610000
+
+[Shift Assist Off by Default]
+author=Giantvince1
+description=Shift assist starts off (manual) instead of on. It can still be toggled as usual.
+patch=0,EE,001D3FF8,word,AC400000
+
