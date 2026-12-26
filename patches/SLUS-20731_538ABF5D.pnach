@@ -1,0 +1,25 @@
+gametitle=Tony Hawk's Underground (NTSC-U) SLUS-20731 538ABF5D
+
+[60 FPS]
+author=NotRob
+description=Removes the game's frame lock so it always syncs to every vblank instead of waiting extra vblanks per frame. The game times itself from measured frame length, so speed stays normal. If it can't hold 60, set EE Cycle Rate to 130% or higher in the game's properties.
+patch=1,EE,00182898,word,10000010 // 12000010 always take the no-lock path
+
+[Widescreen 16:9]
+author=NotRob
+description=Sets the screen aspect to 16:9 and widens the horizontal view by 4/3 so you see more on the sides. Switches PCSX2 to 16:9.
+gsaspectratio=16:9
+patch=1,EE,00387590,word,3FE38E39 // 3FAAAAAB screen aspect 4/3 -> 16/9
+patch=1,EE,0017BF04,word,0C03FF80 // 0C0D0456 projection tan() -> tan() x4/3 helper
+patch=1,EE,000FFE00,word,27BDFFF0 // addiu       $sp, $sp, -0x10
+patch=1,EE,000FFE04,word,FFBF0000 // sd          $ra, 0x0($sp)
+patch=1,EE,000FFE08,word,0C0D0456 // jal         func_341158
+patch=1,EE,000FFE0C,word,00000000 // nop
+patch=1,EE,000FFE10,word,3C013FAA // lui         $at, 0x3FAA
+patch=1,EE,000FFE14,word,3421AAAB // ori         $at, $at, 0xAAAB
+patch=1,EE,000FFE18,word,44810800 // mtc1        $at, $f1
+patch=1,EE,000FFE1C,word,00000000 // nop
+patch=1,EE,000FFE20,word,46010002 // mul.s       $f0, $f0, $f1
+patch=1,EE,000FFE24,word,DFBF0000 // ld          $ra, 0x0($sp)
+patch=1,EE,000FFE28,word,03E00008 // jr          $ra
+patch=1,EE,000FFE2C,word,27BD0010 // addiu       $sp, $sp, 0x10
