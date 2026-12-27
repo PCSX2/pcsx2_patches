@@ -20,6 +20,9 @@ patch=1,EE,003ba4b0,word,0c09955d
 //Force widescreen from the start
 patch=1,EE,21FB5830,byte,1
 
+// Allocate room for 384 distant water tiles per list at boot.
+patch=0,EE,00271F6C,word,24070180
+
 [50 FPS]
 author=Snake356
 description=Patches the game to run at 50 FPS (Might need 180% EE Overclock to be stable).
