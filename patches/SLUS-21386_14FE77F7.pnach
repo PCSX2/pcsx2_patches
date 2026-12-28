@@ -330,7 +330,7 @@ patch=1,EE,20720A20,extended,3F800000
 patch=1,EE,205D8070,extended,00000008
 patch=1,EE,205D8074,extended,0000001E
 patch=1,EE,00720A18,extended,00000000
- 
+
 // At the world initializer entry, change the requested interval before it is stored.
 // Entry 0065CCD0, replacement 0065CD38. All seven words identify the native routine.
 dpatch=0,7,1,0,27BDF970,4,FFBF00A0,2C,0C0632FA,60,8F83AB3C,64,3C0541D8,68,24040001,78,A0640068,68,24040000
