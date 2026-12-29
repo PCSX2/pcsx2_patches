@@ -11,6 +11,6 @@ patch=1,EE,002b26c0,word,3f400000 //3f800000 X-Fov
 
 [60 FPS]
 author=MartiUK
-description=Might need EE overclock (180%), MTVU enabled
+description=Cutscenes etc. are still locked to 30 fps. Might need EE overclock (180%) & MTVU enabled.
 patch=1,EE,00221ae0,word,1000002a // Remove the 30 FPS cap check
 patch=1,EE,00221b98,word,1000ffe4 // Removes ~8 frame 30 FPS drop after a frame dip
