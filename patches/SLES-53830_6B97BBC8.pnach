@@ -3,7 +3,7 @@ gametitle=Psychonauts (PAL-M) (SLES-53830) 6B97BBC8
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=pelvicthrustman
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Widescreen
 patch=1,EE,001ea96c,word,3c013f40 //00000000 (horizontal fov)
 patch=1,EE,001ea970,word,4481f800 //00000000

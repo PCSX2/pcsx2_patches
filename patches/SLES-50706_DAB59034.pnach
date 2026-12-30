@@ -3,7 +3,7 @@ gametitle=Army Men - RTS (PAL-Unk)(SLES-50706) DAB59034
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //3D Scene which is proceeding automatically
 //803f013c 00188144 9000b17f
 patch=1,EE,001a37f4,word,3c013fab //3c013f80 Fov

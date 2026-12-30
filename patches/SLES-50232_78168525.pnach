@@ -3,7 +3,7 @@ gametitle=Off-Road - Wide Open (PAL-M5) [SLES-50232]
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen hack conversion
+description=Renders the game in 16:9 aspect ratio.
 
 //hor fov (default = 3F800000)
 

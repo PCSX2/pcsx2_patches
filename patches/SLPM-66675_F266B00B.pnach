@@ -3,7 +3,7 @@ gametitle=Kingdom Hearts 2 Final Mix + (NTSC-J) SLPM-66675 F266B00B
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 // old widescreen
 //patch=1,EE,203A7BBC,word,3F19999A // 3F4CCCCC (hor axis)
 //patch=1,EE,2036A0B8,word,43C00000 // 44000000 (zoom)

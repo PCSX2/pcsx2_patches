@@ -1,7 +1,7 @@
 gametitle=Star Wars - Battlefront NTSC-U SLUS-20898 503BF9E1
 
 [Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 gsaspectratio=16:9
 patch=1,EE,004c4804,word,46010034
 patch=1,EE,004c4808,word,45020005

@@ -1,4 +1,11 @@
-gametitle=Manhunt 2 (PAL) (SLES_548.19)
+gametitle=Manhunt 2 (PAL) (SLES-54819)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+patch=1,EE,004C25CC,word,00000001
+patch=1,EE,00288810,word,24020001
 
 [50 FPS]
 author=PeterDelta

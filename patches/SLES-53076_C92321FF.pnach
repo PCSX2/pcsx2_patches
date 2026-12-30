@@ -3,7 +3,7 @@ gametitle=Trigger Man (PAL-M) (SLES-53076)C92321FF
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //X-Fov
 patch=1,EE,00132cf8,word,3c013f40 //3c013f80
 

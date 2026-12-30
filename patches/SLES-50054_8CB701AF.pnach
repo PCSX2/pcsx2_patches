@@ -3,7 +3,7 @@ gametitle=Midnight Club - Street Racing (PAL-M) SLES-50054 8CB701AF
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,2047A700,extended,3F400000
 patch=1,EE,204280A0,extended,3FAB0000
 patch=1,EE,2047A714,extended,3F800000

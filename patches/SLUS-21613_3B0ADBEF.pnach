@@ -1,6 +1,13 @@
 gametitle=Manhunt 2 (NTSC-U) (SLUS-21613)
 
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+patch=1,EE,004C244C,word,00000001
+patch=1,EE,002887A8,word,24020001
+
 [60 FPS]
 author=asasega
-description=Patches the game to run at 60 FPS.
-patch=1,EE,20370DA8,word,24020001
+description=Might need EE Overclock at 130%.
+patch=1,EE,00370DA8,word,24020001

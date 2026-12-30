@@ -2,7 +2,7 @@ gametitle=Bomberman Hardball (E)(SLES-53301)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 author=Bigdemon
 //Widescreen hack 16:9
 

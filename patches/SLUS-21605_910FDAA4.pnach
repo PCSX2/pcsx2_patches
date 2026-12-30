@@ -1,17 +1,115 @@
-gametitle=Nicktoons - Attack of the Toybots (U)(SLUS-21605)
+gametitle=Nicktoons - Attack of the Toybots (USA)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=Arapapa
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
-//Zoom
-//403f013c 00608144 a8a80c0c
-patch=1,EE,0012a818,word,3c013f80 //3c013f40
+author=Arapapa & CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// 1) Enables the engine's native widescreen flag:
+patch=1,EE,00277F50,word,AE060020
+// 2) Fixes the "Press Start" screen:
+patch=1,EE,00153534,word,24040000
+// 3) Fixes the copyright/legal screen:
+patch=1,EE,0014ABA0,word,24A5AC70
+// 4) 3D Hor+:
+// Zoom
+patch=1,EE,0012A818,word,3C013F80
+// Y-Fov
+patch=1,EE,00276FF0,word,08030000
+patch=1,EE,000C0000,word,3C013F40
+patch=1,EE,000C0004,word,44810000
+patch=1,EE,000C0008,word,46000803
+patch=1,EE,000C000C,word,E7A0000C
+patch=1,EE,000C0010,word,0809DBFD
 
-//Y-Fov
-patch=1,EE,00276ff0,word,08030000 //e7a1000c
-patch=1,EE,000c0000,word,3c013f40
-patch=1,EE,000c0004,word,4481f000
-patch=1,EE,000c0008,word,461e0f83
-patch=1,EE,000c000c,word,e7be000c
-patch=1,EE,000c0010,word,0809dbfd
+[2 Player Story Mode]
+author=CRASHARKI
+description=Enables a second player in single-player levels. Press START to join and L2 to leave the game (Player 2 can only join when a second character is available).
+// 1a) Remove the level-flag gate so the assignment loop always runs.
+patch=1,EE,001F0D4C,word,00000000
+// 1b) Leave handler (player 2 presses L2).
+patch=1,EE,001F0D30,word,8F9E8DC4
+patch=1,EE,001F0D34,word,00008021
+patch=1,EE,001F0D38,word,26920004
+patch=1,EE,001F0D3C,word,1000006C
+patch=1,EE,001F0D40,word,00000000
+patch=1,EE,001F0D44,word,080660F7
+patch=1,EE,001F0D48,word,00000000
+patch=1,EE,001983DC,word,24090002
+patch=1,EE,001983E0,word,15090005
+patch=1,EE,001983E4,word,3C050001
+patch=1,EE,001983E8,word,8E310004
+patch=1,EE,001983EC,word,8E290008
+patch=1,EE,001983F0,word,08067E97
+patch=1,EE,001983F4,word,8EA40000
+patch=1,EE,001983F8,word,0807C3BC
+patch=1,EE,001983FC,word,00000000
+patch=1,EE,0019FA5C,word,1524E266
+patch=1,EE,0019FA60,word,8C820000
+patch=1,EE,0019FA64,word,8C42004C
+patch=1,EE,0019FA68,word,0040F809
+patch=1,EE,0019FA6C,word,34A5000E
+patch=1,EE,0019FA70,word,1040E261
+patch=1,EE,0019FA74,word,8E250014
+patch=1,EE,0019FA78,word,080C6F17
+patch=1,EE,0019FA7C,word,02802021
+patch=1,EE,0031BC5C,word,0C07C168
+patch=1,EE,0031BC60,word,00000000
+patch=1,EE,0031BC64,word,0807C3BC
+patch=1,EE,0031BC68,word,00000000
+// 1c) Level-start player setup trims the human list to max(connected controllers, 1).
+patch=1,EE,001EFEC8,word,24030001
+// 2) Join on button press + correct character + safe special levels.
+patch=1,EE,001F0D60,word,0C0420F8
+patch=1,EE,001F0D64,word,03C02021
+patch=1,EE,001F0D68,word,26100001
+patch=1,EE,001F0D6C,word,0040A821
+patch=1,EE,001F0D70,word,8E88000C
+patch=1,EE,001F0D74,word,24090001
+patch=1,EE,001F0D78,word,1509FFF2
+patch=1,EE,001F0D7C,word,8E910014
+patch=1,EE,001F0D80,word,8E310000
+patch=1,EE,001F0D84,word,8E280008
+patch=1,EE,001F0D88,word,8EA90000
+patch=1,EE,001F0D8C,word,11200058
+patch=1,EE,001F0D90,word,8E310014
+patch=1,EE,001F0D94,word,11090056
+patch=1,EE,001F0D98,word,01202021
+patch=1,EE,001F0D9C,word,8C820000
+patch=1,EE,001F0DA0,word,8C42004C
+patch=1,EE,001F0DA4,word,3C050001
+patch=1,EE,001F0DA8,word,0040F809
+patch=1,EE,001F0DAC,word,34A50006
+patch=1,EE,001F0DB0,word,1040004F
+patch=1,EE,001F0DB4,word,AFB00014
+patch=1,EE,001F0DB8,word,8E83002C
+patch=1,EE,001F0DBC,word,8E840034
+patch=1,EE,001F0DC0,word,18600013
+patch=1,EE,001F0DC4,word,8C820000
+patch=1,EE,001F0DC8,word,1040000E
+patch=1,EE,001F0DCC,word,24840004
+patch=1,EE,001F0DD0,word,1051000C
+patch=1,EE,001F0DD4,word,00408821
+patch=1,EE,001F0DD8,word,8E480010
+patch=1,EE,001F0DDC,word,8D040000
+patch=1,EE,001F0DE0,word,24840060
+patch=1,EE,001F0DE4,word,02202821
+patch=1,EE,001F0DE8,word,0C07BC4A
+patch=1,EE,001F0DEC,word,00000000
+patch=1,EE,001F0DF0,word,27B70010
+patch=1,EE,001F0DF4,word,00009821
+patch=1,EE,001F0DF8,word,2696001C
+patch=1,EE,001F0DFC,word,0807C386
+patch=1,EE,001F0E00,word,00000000
+patch=1,EE,001F0E04,word,2463FFFF
+patch=1,EE,001F0E08,word,1C60FFEE
+patch=1,EE,001F0E0C,word,00000000
+patch=1,EE,001F0E10,word,0807C3BB
+patch=1,EE,001F0E14,word,00000000
+// Skip the old cleanup loop.
+patch=1,EE,001F0E24,word,00000000
+// 3) Remove the "UI owner device" filter for gameplay input so both controllers can always act/pause.
+patch=1,EE,00107B70,word,03E00008
+patch=1,EE,00107B74,word,24020001
+// 4) Camera: force the 50/50 blend of both players in the follow camera.
+patch=1,EE,001274D0,word,00000000
+patch=1,EE,001274E4,word,00000000

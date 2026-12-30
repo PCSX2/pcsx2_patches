@@ -6,7 +6,7 @@ gametitle=Shrek 2 (Spain) (SLES_523.82)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 
 [50/60 FPS]
 author=PeterDelta

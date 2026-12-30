@@ -3,7 +3,7 @@ gametitle=Driven to Destruction (PAL-M) SLES-52733 3F0D3C94
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Enable native widescreen
+description=Enable native widescreen.
 patch=1,EE,00100620,word,14400003
 
 [480p Mode]

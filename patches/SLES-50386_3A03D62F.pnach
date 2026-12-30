@@ -2,7 +2,7 @@ gametitle=Crash Bandicoot Wrath Of Cortex (SLES-50386) (PAL) Ver 2.01
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+description=Renders the game in 16:9 aspect ratio.
 
 // 16:9 hack
 patch=1,EE,21D43044,extended,3F100000 // 3F400000

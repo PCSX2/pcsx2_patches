@@ -3,7 +3,7 @@ gametitle=Alarm for Cobra 11 Vol.2 - Hot Pursuit PAL-E SLES-53360 12117804
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen hack conversion
+description=Renders the game in 16:9 aspect ratio.
 
 //Widescreen 16:9
 

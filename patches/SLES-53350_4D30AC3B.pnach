@@ -1,0 +1,41 @@
+gametitle=Sonic Gems Collection (PAL-M) SLES-53350 4D30AC3B elf: S2.DAT Sonic R
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Renders the game in 16:9 aspect ratio.
+// NuCameraInit (0x177410): store aspect = 0.75*0.75 = 0.5625 instead of 0.75
+patch=1,EE,00177470,word,08040098 // j 0x100260 (delay slot 0x177474 still runs)
+patch=1,EE,00100260,word,46031802 // mul.s f0, f3, f3
+patch=1,EE,00100264,word,e6000044 // swc1 f0, 0x44(s0)  (aspect)
+patch=1,EE,00100268,word,0805dd1e // j 0x177478
+patch=1,EE,0010026c,word,00000000 // nop
+// S3D (characters/objects) projection X scale at 0x2DCD00: use 3/4 while drawing 3D,
+// keeping the original value at 0x2DCCF4 and restoring it around the 2D HUD call 0x14F428
+patch=1,EE,0014B1CC,word,0805d994 // j 0x176650 (replace move s0,zero; delay slot loads layer count)
+patch=1,EE,00176650,word,3c10002e // lui s0, 0x2e
+patch=1,EE,00176654,word,8e01cd00 // lw at, -0x3300(s0)  (original X scale)
+patch=1,EE,00176658,word,ae01ccf4 // sw at, -0x330c(s0)  (save at 0x2DCCF4)
+patch=1,EE,0017665C,word,00018082 // srl s0, at, 2
+patch=1,EE,00176660,word,00308023 // subu s0, at, s0  (scale * 3/4)
+patch=1,EE,00176664,word,3c01002e // lui at, 0x2e
+patch=1,EE,00176668,word,ac30cd00 // sw s0, -0x3300(at)  (0x2DCD00 = scaled)
+patch=1,EE,0017666C,word,00008021 // move s0, zero
+patch=1,EE,00176670,word,08052c75 // j 0x14b1d4
+patch=1,EE,00176674,word,00000000 // nop
+patch=1,EE,0014B294,word,0c05d9a0 // jal 0x176680 (around HUD 0x14F428)
+patch=1,EE,00176680,word,27bdfff0 // addiu sp, sp, -0x10
+patch=1,EE,00176684,word,afbf0000 // sw ra, 0(sp)
+patch=1,EE,00176688,word,3c02002e // lui v0, 0x2e
+patch=1,EE,0017668C,word,8c43ccf4 // lw v1, -0x330c(v0)  (saved original X scale)
+patch=1,EE,00176690,word,ac43cd00 // sw v1, -0x3300(v0)  (restore unscaled for 2D HUD)
+patch=1,EE,00176694,word,0c053d0a // jal 0x14f428
+patch=1,EE,00176698,word,00000000 // nop
+patch=1,EE,0017669C,word,3c02002e // lui v0, 0x2e
+patch=1,EE,001766A0,word,8c43ccf4 // lw v1, -0x330c(v0)
+patch=1,EE,001766A4,word,00030882 // srl at, v1, 2
+patch=1,EE,001766A8,word,00610823 // subu at, v1, at  (scale * 3/4)
+patch=1,EE,001766AC,word,ac41cd00 // sw at, -0x3300(v0)  (back to scaled for 3D)
+patch=1,EE,001766B0,word,8fbf0000 // lw ra, 0(sp)
+patch=1,EE,001766B4,word,03e00008 // jr ra
+patch=1,EE,001766B8,word,27bd0010 // addiu sp, sp, 0x10

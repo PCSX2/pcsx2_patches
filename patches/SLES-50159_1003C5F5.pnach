@@ -3,7 +3,7 @@ gametitle=Gungriffon Blaze (F)(SLES-50159)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 //Widescreen hack 16:9
 

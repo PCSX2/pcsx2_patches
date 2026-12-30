@@ -1,0 +1,28 @@
+gametitle=Jackass - The Game - NTSC-U (SLUS-21627)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// 1) Force native 16:9 mode.
+patch=1,EE,00290900,word,03E00008
+patch=1,EE,00290904,word,24020001
+// 2) Correct the HUD / 2D layer.
+patch=1,EE,00223EFC,word,3C0243A0
+patch=1,EE,00223F08,word,44821000
+patch=1,EE,00223F18,word,3C024370
+patch=1,EE,00223F20,word,44820000
+patch=1,EE,00314614,word,3C024370
+patch=1,EE,0031461C,word,44821000
+patch=1,EE,00314624,word,3C0243A0
+patch=1,EE,0031462C,word,44820000
+patch=1,EE,0034B9A4,word,3C0243A0
+patch=1,EE,0034B9B0,word,44821000
+patch=1,EE,0034B9BC,word,3C024370
+patch=1,EE,0034B9C4,word,44820000
+patch=1,EE,00352490,word,3C0243A0
+patch=1,EE,0035249C,word,44821000
+patch=1,EE,003524A8,word,3C024370
+patch=1,EE,003524B0,word,44820000
+patch=1,EE,0035FF60,word,3C0243A0
+patch=1,EE,0035FF64,word,44820000

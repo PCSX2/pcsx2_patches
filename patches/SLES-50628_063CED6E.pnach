@@ -3,7 +3,7 @@ gametitle=The Simpsons - Road Rage (PAL-M5) (SLES-50628) 063CED6E
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,001a1914,word,3c013fc0 // 3c013f9c 1-player zoom
 patch=1,EE,001a1918,word,34214000 // 342161ab 1-player zoom
 patch=1,EE,001a1924,word,3c013fe3 // 3c013faa 1-player ver fov

@@ -3,7 +3,7 @@ gametitle=Hobbit, The (U) (SLUS-20655) 2D29C32F
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa & PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,00389B30,word,3C013ED5 //3C013F00 Y-Fov
 patch=1,EE,00389C44,word,3C013F49 //3C013F00 Render fix
 patch=1,EE,003887C8,word,3C013F1D

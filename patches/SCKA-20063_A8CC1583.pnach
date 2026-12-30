@@ -3,7 +3,7 @@ gametitle=Sly Cooper 3 - Honour Among Thieves (K)(SCKA-20063)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=sergx12, ported by arapapa
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 
 //X-Fov 16:9
 patch=1,EE,00166bec,word,3c014455 //3c014420

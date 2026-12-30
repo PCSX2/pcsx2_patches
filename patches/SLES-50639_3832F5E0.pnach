@@ -3,7 +3,7 @@ gametitle=Everblue (PAL) (SLES-50639) 3832F5E0
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //X-fov
 //803f023c 00688244 0045023c
 patch=1,EE,0012ae64,word,3c023f40 //3c023f80

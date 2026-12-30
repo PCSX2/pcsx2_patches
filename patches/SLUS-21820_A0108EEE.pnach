@@ -1,0 +1,8 @@
+gametitle=Legend of Spyro, The - Dawn of the Dragon (USA)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+patch=1,EE,00758EC8,word,3FE38E39
+patch=1,EE,003AEEB8,word,24110001

@@ -9,7 +9,7 @@ patch=1,EE,00154954,word,10000009
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,003cd7fc,word,3f400000
 
 [No Guncon Flash]

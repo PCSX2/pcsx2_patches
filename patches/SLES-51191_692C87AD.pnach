@@ -3,7 +3,7 @@ gametitle=Auto Modellista (PAL-M) (SLES-51191) 692C87AD
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=nemesis2000
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 
 //gameplay
 patch=1,EE,0038972c,word,3fe38e38

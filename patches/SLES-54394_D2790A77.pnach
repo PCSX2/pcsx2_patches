@@ -1,0 +1,12 @@
+gametitle=Family Guy - Video Game (SLES-54394)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable unused native widescreen.
+// 3D/projection widescreen like in XBOX version
+patch=1,EE,0011B3A4,word,24020001 // v0 = 1 (projection path; keep 0.85 constant untouched)
+patch=1,EE,0011B4C0,word,24020001 // v0 = 1 (projection aspect factor 0.75/1.0 select)
+// HUD adapted for widescreen like in PSP version (Breaks health/sound bars)
+//patch=1,EE,00105EA8,word,24040001 // HUD/UI rescale (breaks HUD layout)
+//patch=1,EE,00105DFC,word,24020001 // world/screen aspect math; can counteract/no visible gain

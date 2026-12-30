@@ -3,7 +3,7 @@ gametitle=Dukes of Hazzard, The - Return of the General Lee (NTSC-U) SLUS-20959 
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0024E1EC,extended,A1
 
 [60 FPS]

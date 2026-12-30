@@ -1,7 +1,7 @@
 gametitle=Kengou 2 (NTSC-J) [SLPS-25107]
 
 [Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 gsaspectratio=16:9
 
 //Gameplay 16:9

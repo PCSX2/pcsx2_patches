@@ -3,7 +3,7 @@ gametitle=F1 Career Challenge (PAL & NTSC-U)(SLUS-20693 & SLES-51584)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,00328744,word,01010101
 
 [60 FPS]

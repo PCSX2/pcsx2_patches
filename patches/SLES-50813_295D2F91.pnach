@@ -3,7 +3,7 @@ gametitle=Spider-Man - The Movie (F)(SLES-50813)
 //[Widescreen 16:9]
 //gsaspectratio=16:9
 //author=Bigdemon
-//description=Widescreen Hack Conversion
+//description=Renders the game in 16:9 aspect ratio.
 
 //Y-Fov
 //patch=1,EE,004cff54,word,3fe38e2a //3faaaaab

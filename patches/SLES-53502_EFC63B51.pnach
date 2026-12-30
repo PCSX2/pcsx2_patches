@@ -3,7 +3,7 @@ gametitle=Star Wars: Battlefront 2 (F)(SLES-53502)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 //Game changes ELF on boot to SWBFRNT2.ELF with active CRC EFC63B51
 

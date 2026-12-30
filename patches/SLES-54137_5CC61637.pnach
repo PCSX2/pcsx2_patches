@@ -3,7 +3,7 @@ gametitle=Just Cause (PAL-M) (SLES-54137) 5CC61637
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Widescreen hack 16:9
 
 //0000803f 0000803f 0000003f 66666645

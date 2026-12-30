@@ -3,7 +3,7 @@ gametitle=Freedom Fighters (PAL-F) SLES-51468 A6698B41 FF.ELF
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Enable native widescreen
+description=Enable native widescreen.
 patch=1,EE,0056987C,extended,01
 
 [50/60 FPS]

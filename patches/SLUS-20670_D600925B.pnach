@@ -22,7 +22,7 @@ gametitle=The Great Escape (NTSC-U) SLUS-20670 D600925B
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PliskinDev
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,20425B16,extended,3FE38E39
 patch=1,EE,2047FAE8,extended,3FE38E39
 patch=1,EE,2047FAEC,extended,3FE38E39

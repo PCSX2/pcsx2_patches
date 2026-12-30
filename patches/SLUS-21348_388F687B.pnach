@@ -1,0 +1,18 @@
+gametitle=Yakuza (USA) (SLUS-21348)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// Initialize CActWideTVManager as wide -> [obj+0x74]=1 (16:9 aspect).
+patch=1,EE,003F6FD8,word,24030008 // andi $v1,$v1,8  -> addiu $v1,$zero,8
+// Runtime TV-mode sync -> set mode 6 (wide).
+patch=1,EE,0034C4D8,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// UI / screen-scale adjustment for 16:9.
+patch=1,EE,0037FB1C,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// Movie captions / subtitles in wide mode.
+patch=1,EE,002797E4,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+patch=1,EE,00279A54,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+patch=1,EE,0027A1A0,word,24020008 // andi $v0,$v0,8  -> addiu $v0,$zero,8
+// USA-only wide consumer: TALK picture path selection.
+patch=1,EE,003E9980,word,24030008 // andi $v1,$v1,8  -> addiu $v1,$zero,8

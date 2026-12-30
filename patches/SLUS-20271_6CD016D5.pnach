@@ -2,7 +2,7 @@ gametitle=Shifters SLUS_202.71 6CD016D5
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,204c4ed0,extended,3F81DE4A
 patch=1,EE,204c4f50,extended,3F81DE4A
 

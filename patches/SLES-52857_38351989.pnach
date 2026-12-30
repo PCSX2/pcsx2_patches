@@ -3,7 +3,7 @@ gametitle=Fairly OddParents, The - Shadow Showdown (PAL-E) SLES-52857 38351989
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa, ported by PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,00361D8C,word,080F09E8
 patch=1,EE,003C27A0,word,46166302
 patch=1,EE,003C27A4,word,3C013F9D

@@ -3,7 +3,7 @@ gametitle=Hobbit - The Prelude to the Lord of the Rings (PAL-M) (SLES-51723) 554
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa & PeterDelta
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,0038B768,word,3C013ED5 //3C013F00 Y-Fov
 patch=1,EE,0038B87C,word,3C013F49 //3c013f00 Render fix
 patch=1,EE,0038A400,word,3C013F1D

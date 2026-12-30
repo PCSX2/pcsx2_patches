@@ -4,7 +4,7 @@ gametitle=Freedom Fighters (PAL-F) SLES-51468 BADCA543
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=PeterDelta
-description=Enable native widescreen
+description=Enable native widescreen.
 
 [50/60 FPS]
 author=PeterDelta

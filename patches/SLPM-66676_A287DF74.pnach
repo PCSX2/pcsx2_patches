@@ -1,7 +1,7 @@
 gametitle=Kingdom Hearts: Re:Chain of Memories (SLPM-66676)
 
 [Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 gsaspectratio=16:9
 
 //gameplay by asmodean

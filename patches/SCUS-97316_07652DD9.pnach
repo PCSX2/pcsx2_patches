@@ -3,7 +3,7 @@ gametitle=Sly 2 - Band of Thieves (SCUS-97316)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=nemesis2000 & PsxFan107
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 // Widescreen by nemesis2000
 patch=1,EE,2014D750,word,3C013FDD
 patch=1,EE,2014D754,word,3421A523

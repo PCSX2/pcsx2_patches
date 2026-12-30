@@ -1,7 +1,7 @@
 gametitle=Shin Megami Tensei: Persona 3 FES (SLUS-21621) (UNDUB)
 
 [Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 gsaspectratio=16:9
 
 //Widescreen 16:9

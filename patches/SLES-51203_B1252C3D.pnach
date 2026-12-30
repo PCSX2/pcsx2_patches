@@ -1,9 +1,9 @@
 gametitle=Enter the Matrix [PAL-M5] (SLES_512.03) V2.00
 
-description=Widescreen hack conversion
-author=Bigdemon
 [Widescreen 16:9]
 gsaspectratio=16:9
+author=Bigdemon
+description=Renders the game in 16:9 aspect ratio.
 
 //Built-in widescreen 16:9
 patch=1,EE,001CEFEC,word,A2740BCC //AE600BCC (Increases hor. axis)

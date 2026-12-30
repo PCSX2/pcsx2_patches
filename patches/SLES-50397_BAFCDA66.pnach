@@ -4,7 +4,7 @@ gametitle=Prisoner of War (PAL-M5) (SLES-50397) BAFCDA66
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=ElHecht
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 
 [Widescreen 16:10]
 gsaspectratio=Stretch

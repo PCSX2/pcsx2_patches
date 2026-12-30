@@ -2,7 +2,7 @@ gametitle=Worms Forts - Under Siege (PAL-M2) (SLES-52342)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 author=Bigdemon
 
 //Widescreen hack 16:9

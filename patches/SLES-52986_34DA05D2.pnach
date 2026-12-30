@@ -3,7 +3,7 @@ gametitle=Nickelodeon Bob Esponja - La Película (PAL-S) (SLES-52986)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Bigdemon
-description=Widescreen Hack Conversion
+description=Renders the game in 16:9 aspect ratio.
 
 patch=1,EE,00437f74,word,46010083 //Multiply Aspect
 patch=1,EE,00437f78,word,E7A20028 //Store Multiplied Aspect

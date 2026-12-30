@@ -3,7 +3,7 @@ gametitle=Crash Bandicoot Wrath Of Cortex (SLUS-20238) (Version 1.01)
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=flameofrecca; ported by PsxFan107
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+description=Renders the game in 16:9 aspect ratio.
 patch=1,EE,001138B8,extended,3c013f11 //vertical fov
 patch=1,EE,001127A0,extended,3c013f2a //zoom value
 patch=1,EE,0011287C,extended,3c013f2a //render value

@@ -3,7 +3,7 @@ gametitle=Bee Movie Game (U)(SLUS-21622) 07717046
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Renders the game in 16:9 aspect ratio
+description=Renders the game in 16:9 aspect ratio.
 //Zoom
 //003f023c 1c0101c6
 patch=1,EE,001864b0,word,3c023f1a //3c023f00

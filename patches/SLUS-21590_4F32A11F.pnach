@@ -2,8 +2,8 @@ gametitle=Grand Theft Auto: Vice City Stories (SLUS-21590)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=nemesis2000 + CRASHARKI
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+author=nemesis2000 & CRASHARKI
+description=Enable enhanced native widescreen.
 
 //widescreen fix
 patch=1,EE,002653d8,word,3c013f9d

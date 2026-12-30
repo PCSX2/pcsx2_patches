@@ -1,0 +1,13 @@
+gametitle=Jak X - Combat Racing (USA) (v2.00)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=CRASHARKI
+description=Enable native widescreen.
+// Force the startup scf-get-aspect call to return 2 (16:9).
+patch=1,EE,20266A5C,extended,24020002
+// Underlying OSD aspect getter always returns 2 (16:9).
+patch=1,EE,20124FA8,extended,03E00008
+patch=1,EE,20124FAC,extended,24020002
+// scf-get-aspect: force the native aspect function to return 2 (16:9).
+patch=1,EE,2026AEFC,extended,24020002

@@ -1,7 +1,7 @@
 gametitle=Def Jam: Fight for NY (SLUS-21004)
 
 [Widescreen 16:9]
-description=Renders the game in 16:9 aspect ratio, instead of 4:3.
+description=Renders the game in 16:9 aspect ratio.
 gsaspectratio=16:9
 
 patch=1,EE,00361a34,word,10a20016
