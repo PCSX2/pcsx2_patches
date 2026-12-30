@@ -20,3 +20,96 @@ patch=1,EE,000C0004,word,44810000
 patch=1,EE,000C0008,word,46000803
 patch=1,EE,000C000C,word,E7A0000C
 patch=1,EE,000C0010,word,0809DC85
+
+[2 Player Story Mode]
+author=CRASHARKI
+description=Enables a second player in single-player levels. Press START to join and L2 to leave the game (Player 2 can only join when a second character is available).
+// 1a) Remove the level-flag gate so the assignment loop always runs.
+patch=1,EE,001F0DFC,word,00000000
+// 1b) Leave handler (player 2 presses L2).
+patch=1,EE,001F0DE0,word,8F9E8DC4
+patch=1,EE,001F0DE4,word,00008021
+patch=1,EE,001F0DE8,word,26920004
+patch=1,EE,001F0DEC,word,1000006C
+patch=1,EE,001F0DF0,word,00000000
+patch=1,EE,001F0DF4,word,08066121
+patch=1,EE,001F0DF8,word,00000000
+patch=1,EE,00198484,word,24090002
+patch=1,EE,00198488,word,15090005
+patch=1,EE,0019848C,word,3C050001
+patch=1,EE,00198490,word,8E310004
+patch=1,EE,00198494,word,8E290008
+patch=1,EE,00198498,word,08067EC7
+patch=1,EE,0019849C,word,8EA40000
+patch=1,EE,001984A0,word,0807C3E8
+patch=1,EE,001984A4,word,00000000
+patch=1,EE,0019FB1C,word,1524E260
+patch=1,EE,0019FB20,word,8C820000
+patch=1,EE,0019FB24,word,8C42004C
+patch=1,EE,0019FB28,word,0040F809
+patch=1,EE,0019FB2C,word,34A5000E
+patch=1,EE,0019FB30,word,1040E25B
+patch=1,EE,0019FB34,word,8E250014
+patch=1,EE,0019FB38,word,080C6F9F
+patch=1,EE,0019FB3C,word,02802021
+patch=1,EE,0031BE7C,word,0C07C194
+patch=1,EE,0031BE80,word,00000000
+patch=1,EE,0031BE84,word,0807C3E8
+patch=1,EE,0031BE88,word,00000000
+// 1c) Level-start player setup trims the human list to max(connected controllers, 1).
+patch=1,EE,001EFF78,word,24030001
+// 2) Join on button press + correct character + safe special levels.
+patch=1,EE,001F0E10,word,0C0420F8
+patch=1,EE,001F0E14,word,03C02021
+patch=1,EE,001F0E18,word,26100001
+patch=1,EE,001F0E1C,word,0040A821
+patch=1,EE,001F0E20,word,8E88000C
+patch=1,EE,001F0E24,word,24090001
+patch=1,EE,001F0E28,word,1509FFF2
+patch=1,EE,001F0E2C,word,8E910014
+patch=1,EE,001F0E30,word,8E310000
+patch=1,EE,001F0E34,word,8E280008
+patch=1,EE,001F0E38,word,8EA90000
+patch=1,EE,001F0E3C,word,11200058
+patch=1,EE,001F0E40,word,8E310014
+patch=1,EE,001F0E44,word,11090056
+patch=1,EE,001F0E48,word,01202021
+patch=1,EE,001F0E4C,word,8C820000
+patch=1,EE,001F0E50,word,8C42004C
+patch=1,EE,001F0E54,word,3C050001
+patch=1,EE,001F0E58,word,0040F809
+patch=1,EE,001F0E5C,word,34A50006
+patch=1,EE,001F0E60,word,1040004F
+patch=1,EE,001F0E64,word,AFB00014
+patch=1,EE,001F0E68,word,8E83002C
+patch=1,EE,001F0E6C,word,8E840034
+patch=1,EE,001F0E70,word,18600013
+patch=1,EE,001F0E74,word,8C820000
+patch=1,EE,001F0E78,word,1040000E
+patch=1,EE,001F0E7C,word,24840004
+patch=1,EE,001F0E80,word,1051000C
+patch=1,EE,001F0E84,word,00408821
+patch=1,EE,001F0E88,word,8E480010
+patch=1,EE,001F0E8C,word,8D040000
+patch=1,EE,001F0E90,word,24840060
+patch=1,EE,001F0E94,word,02202821
+patch=1,EE,001F0E98,word,0C07BC76
+patch=1,EE,001F0E9C,word,00000000
+patch=1,EE,001F0EA0,word,27B70010
+patch=1,EE,001F0EA4,word,00009821
+patch=1,EE,001F0EA8,word,2696001C
+patch=1,EE,001F0EAC,word,0807C3B2
+patch=1,EE,001F0EB0,word,00000000
+patch=1,EE,001F0EB4,word,2463FFFF
+patch=1,EE,001F0EB8,word,1C60FFEE
+patch=1,EE,001F0EBC,word,00000000
+patch=1,EE,001F0EC0,word,0807C3E7
+patch=1,EE,001F0EC4,word,00000000
+// Skip the old cleanup loop.
+patch=1,EE,001F0ED4,word,00000000
+// 3) Remove the "UI owner device" filter for gameplay input so both controllers can always act/pause.
+patch=1,EE,00107B70,word,03E00008
+patch=1,EE,00107B74,word,24020001
+// 4) Camera: force the 50/50 blend of both players in the follow camera.
+patch=1,EE,001274E0,word,00000000
+patch=1,EE,001274F4,word,00000000
