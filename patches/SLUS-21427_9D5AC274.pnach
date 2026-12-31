@@ -2,7 +2,7 @@ gametitle=WWE SmackDown vs. Raw 2007 (SLUS-21427)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=nemesis2000
+author=nemesis2000 (Fog fix by DaBrown95)
 // Scale only camera +0x150. Changing the shared 1.0 at 002B1AC8
 // also shifts the near plane and makes Undertaker's fog obscure the scene.
 // Store 255.0 directly from at to free an instruction for the scale.

@@ -2,7 +2,7 @@ gametitle=WWE SmackDown vs. Raw 2007 (PAL-E) (SLES-54489)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=nemesis2000
+author=nemesis2000 (Fog fix by DaBrown95)
 // Ported to PAL, added 16:10 support (ElHecht)
 
 // 16:9
