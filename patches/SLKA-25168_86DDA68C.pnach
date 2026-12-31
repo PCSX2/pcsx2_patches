@@ -2,9 +2,13 @@ gametitle=WWE SmackDown vs Raw 2007 (K)(SLKA-25168)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
+author=Arapapa (Fog fix by DaBrown95)
 description=Widescreen hack (NTSC-K by Arapapa)
 
-//Widescreen hack 16:9
-patch=1,EE,002b24f0,word,3c013f40 //3c013f80
-
-
+// Scale only camera +0x150. Changing the shared 1.0 at 002B24F0
+// also shifts the near plane and makes Undertaker's fog obscure the scene.
+// Store 255.0 directly from at to free an instruction for the scale.
+patch=1,EE,002B253C,word,3C093F40 // lui t1,0x3f40
+patch=1,EE,002B2568,word,AE090150 // sw t1,0x150(s0)
+patch=1,EE,002B2574,word,AE010180 // sw at,0x180(s0)
+patch=1,EE,002B2584,word,AE010178 // sw at,0x178(s0)

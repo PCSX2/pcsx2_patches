@@ -2,11 +2,16 @@ gametitle=WWE SmackDown vs. Raw 2007 (PAL-E) (SLES-54489)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=nemesis2000
+author=nemesis2000 (Fog fix by DaBrown95)
 // Ported to PAL, added 16:10 support (ElHecht)
 
 // 16:9
-patch=1,EE,002b0830,word,3c013f40 // 3c013f80 hor fov
+// Set camera+0x150 to 0.75 without changing the near plane at +0x160.
+// Keep the original 1.0 at 002B0830. Store both 255.0 constants directly from at.
+patch=1,EE,002B087C,word,3C093F40 // lui t1,0x3f40
+patch=1,EE,002B08B4,word,AE090150 // sw t1,0x150(s0)
+patch=1,EE,002B08C0,word,AE010180 // sw at,0x180(s0)
+patch=1,EE,002B08D0,word,AE010178 // sw at,0x178(s0)
 
 // 16:10
 //patch=1,EE,001025b0,word,3c1b3f55 // 00000000 hor fov
