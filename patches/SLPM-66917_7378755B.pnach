@@ -1,0 +1,14 @@
+gametitle=Grand Theft Auto: Vice City Stories (SLPM-66917)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=PeterDelta & DaBrown95
+description=Corrects display cropping to 16:9.
+patch=1,EE,01FB5830,extended,01
+patch=0,EE,003D3578,extended,3C0142AC
+patch=0,EE,003DA4B4,extended,3C0142AC
+patch=0,EE,003DC37C,extended,3C0142AC
+patch=0,EE,0030AB8C,extended,3C0142AC
+
+// Allocate room for 288 distant water tiles per list at boot.
+patch=0,EE,001F9878,word,24070120

@@ -2,26 +2,16 @@ gametitle=Grand Theft Auto: Vice City Stories (SLUS-21590)
 
 [Widescreen 16:9]
 gsaspectratio=16:9
-author=nemesis2000 + CRASHARKI
-description=Patches the game to run at 16:9 Widescreen Aspect Ratio.
+author=PeterDelta & DaBrown95
+description=Corrects display cropping to 16:9.
+patch=1,EE,01FB5830,extended,01
+patch=0,EE,002970A0,extended,3C0142AC
+patch=0,EE,0029E140,extended,3C0142AC
+patch=0,EE,002A0078,extended,3C0142AC
+patch=0,EE,0037AEE4,extended,3C0142AC
 
-//widescreen fix
-patch=1,EE,002653d8,word,3c013f9d
-patch=1,EE,002653dc,word,44810000
-patch=1,EE,002653e0,word,46006302
-patch=1,EE,002653e4,word,3c020048
-patch=1,EE,002653e8,word,03e00008
-patch=1,EE,002653ec,word,e44c7484
-
-patch=1,EE,0037add4,word,0c0994f6
-patch=1,EE,003b9d14,word,0c0994f9
-patch=1,EE,003ba1b0,word,0c0994f9
-
-//Force widescreen from the start
-patch=1,EE,21FB5830,byte,1
-
-// Allocate room for 384 distant water tiles per list at boot.
-patch=0,EE,00271DDC,word,24070180
+// Allocate room for 288 distant water tiles per list at boot.
+patch=0,EE,00271DDC,word,24070120
 
 [60 FPS]
 author=asasega
